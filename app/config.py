@@ -10,9 +10,9 @@ class Settings(BaseSettings):
     token_algorithm: str
     access_token_expire_minutes: int
     sender_password: str
-
+    sender_email: str
     class Config:
-        env_file = "../.env"
+        env_file = ".env"
 
 
 settings = Settings()
