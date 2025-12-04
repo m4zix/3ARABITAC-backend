@@ -77,7 +77,6 @@ class Car(Base):
     engine = Column(String(50), nullable=False)
     transmission = Column(String(50), nullable=False)
     description = Column(Text, nullable=False)
-    img = Column(String(255), nullable=False)
 
     created_at = Column(
         TIMESTAMP(timezone=True),
@@ -91,6 +90,17 @@ class Car(Base):
     )
 
     reservations = relationship("Reservation", back_populates="car")
+    images = relationship("CarImage", back_populates="car", cascade="all, delete")
+
+
+class CarImage(Base):
+    __tablename__ = "car_images"
+
+    id = Column(Integer, primary_key=True, index=True)
+    car_id = Column(Integer, ForeignKey("cars.id", ondelete="CASCADE"), nullable=False)
+    img_url = Column(String(255), nullable=False)
+
+    car = relationship("Car", back_populates="images")
 
 
 class Reservation(Base):
@@ -107,3 +117,18 @@ class Reservation(Base):
 
     user = relationship("User", back_populates="reservations")
     car = relationship("Car", back_populates="reservations")
+
+
+class PasswordOTP(Base):
+    __tablename__ = "password_otps"
+
+    id = Column(Integer, primary_key=True, index=True)
+    email = Column(String(255), nullable=False)
+    otp = Column(String(6), nullable=False)
+    expires_at = Column(TIMESTAMP(timezone=True), nullable=False)
+
+    created_at = Column(
+        TIMESTAMP(timezone=True),
+        nullable=False,
+        server_default=text("CURRENT_TIMESTAMP"),
+    )

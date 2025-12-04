@@ -1,0 +1,155 @@
+2025-12-03 12:16:59,985 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "28802e57-f9ef-4296-99ec-ed03fca43748",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "109"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "m4zix@m4zix.com",
+  "password": "***",
+  "phone_number": "201234567890"
+}
+2025-12-03 12:17:00,008 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 400 Time: 23.26ms Response: {
+  "detail": "Email already registered"
+}
+2025-12-03 12:17:45,336 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "444ca254-43ee-448e-bd2c-0452e6649ff0",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "109"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "m4zix@m4zix.com",
+  "password": "***",
+  "phone_number": "201234567890"
+}
+2025-12-03 12:17:45,339 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 400 Time: 2.66ms Response: {
+  "detail": "Email already registered"
+}
+2025-12-03 12:21:30,037 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/docs
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "cache-control": "max-age=0",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:21:30,037 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/docs Status: 200 Time: 0.49ms Response: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css">
+    <link rel="shortcut icon" href="https://fastapi.tiangolo.com/img/favicon.png">
+    <title>FastAPI - Swagger UI</title>
+    </head>
+    <body>
+    <div id="swagger-ui">
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+    <!-- `SwaggerUIBundle` is now available on the page -->
+    <script>
+    const ui = SwaggerUIBundle({
+        url: '/openapi.json',
+    "dom_id": "#swagger-ui",
+"layout": "BaseLayout",
+"deepLinking": true,
+"showExtensions": true,
+"showCommonExtensions": true,
+oauth2RedirectUrl: window.location.origin + '/docs/oauth2-redirect',
+    presets: [
+        SwaggerUIBundle.presets.apis,
+        SwaggerUIBundle.SwaggerUIStandalonePreset
+        ],
+    })
+    </script>
+    </body>
+    </html>
+    
+2025-12-03 12:21:30,191 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/openapi.json
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json,*/*",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "cors",
+  "sec-fetch-dest": "empty",
+  "referer": "http://127.0.0.1:8000/docs",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:21:30,261 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/openapi.json Status: 200 Time: 69.49ms Response: {
+  "openapi": "3.1.0",
+  "info": {
+    "title": "FastAPI",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/echo": {
+      "post": {
+        "summary": "Echo",
+        "operationId": "echo_echo_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": true,
+                "type": "object",
+                "title": "Data"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+  ...(truncated)

@@ -1,0 +1,803 @@
+2025-12-04 20:26:46,519 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "none",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-04 20:26:46,520 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/ Status: 200 Time: 0.99ms Response: {
+  "Author": "Mazen Ahmed Haroon",
+  "Nickname": "M4ZiX",
+  "Links": {
+    "Website": "https://m4zix.github.io/",
+    "LinkedIn": "https://www.linkedin.com/in/mazenahmedharoon/",
+    "Email": "mazen.ahmed.haroon@gmail.com"
+  }
+}
+2025-12-04 20:26:46,520 - app_logger - INFO - ================================================================================
+2025-12-04 20:26:46,520 - app_logger - INFO - ================================================================================
+2025-12-04 20:26:46,631 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/favicon.ico
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "no-cors",
+  "sec-fetch-dest": "image",
+  "referer": "http://127.0.0.1:8000/",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-04 20:26:46,632 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/favicon.ico Status: 404 Time: 1.35ms Response: {
+  "detail": "Not Found"
+}
+2025-12-04 20:26:46,632 - app_logger - INFO - ================================================================================
+2025-12-04 20:26:46,632 - app_logger - INFO - ================================================================================
+2025-12-04 20:28:14,566 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/docs
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "none",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-04 20:28:14,567 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/docs Status: 200 Time: 1.23ms Response: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css">
+    <link rel="shortcut icon" href="https://fastapi.tiangolo.com/img/favicon.png">
+    <title>FastAPI - Swagger UI</title>
+    </head>
+    <body>
+    <div id="swagger-ui">
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+    <!-- `SwaggerUIBundle` is now available on the page -->
+    <script>
+    const ui = SwaggerUIBundle({
+        url: '/openapi.json',
+    "dom_id": "#swagger-ui",
+"layout": "BaseLayout",
+"deepLinking": true,
+"showExtensions": true,
+"showCommonExtensions": true,
+oauth2RedirectUrl: window.location.origin + '/docs/oauth2-redirect',
+    presets: [
+        SwaggerUIBundle.presets.apis,
+        SwaggerUIBundle.SwaggerUIStandalonePreset
+        ],
+    })
+    </script>
+    </body>
+    </html>
+    
+2025-12-04 20:28:14,567 - app_logger - INFO - ================================================================================
+2025-12-04 20:28:14,567 - app_logger - INFO - ================================================================================
+2025-12-04 20:28:15,009 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/openapi.json
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json,*/*",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "cors",
+  "sec-fetch-dest": "empty",
+  "referer": "http://127.0.0.1:8000/docs",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-04 20:28:15,118 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/openapi.json Status: 200 Time: 107.57ms Response: {
+  "openapi": "3.1.0",
+  "info": {
+    "title": "FastAPI",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "Root",
+        "operationId": "root__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/login": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Login",
+        "operationId": "login_login_post",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_login_login_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+          ...(truncated)
+2025-12-04 20:28:15,118 - app_logger - INFO - ================================================================================
+2025-12-04 20:28:15,118 - app_logger - INFO - ================================================================================
+2025-12-04 20:52:52,683 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "44d5d7dc-829a-44a4-af23-7f6f8f97ab8d",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "118"
+}
+Query: {}
+Body: {
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "password": "***",
+  "phone_number": "201234567890"
+}
+2025-12-04 20:52:52,963 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 201 Time: 280.14ms Response: {
+  "id": 3,
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "phone_number": "201234567890",
+  "role_id": 2,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 2,
+    "role": "User"
+  },
+  "created_at": "2025-12-04T20:52:52",
+  "updated_at": "2025-12-04T20:52:52"
+}
+2025-12-04 20:52:52,963 - app_logger - INFO - ================================================================================
+2025-12-04 20:52:52,963 - app_logger - INFO - ================================================================================
+2025-12-04 20:53:20,489 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "83baea7e-1758-4735-88ed-5fcb9b4cf0fb",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "34"
+}
+Query: {}
+Body: {
+  "email": "mazen@gmailcc.om"
+}
+2025-12-04 20:53:20,489 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/request-otp Status: 404 Time: 0.80ms Response: {
+  "detail": "Not Found"
+}
+2025-12-04 20:53:20,489 - app_logger - INFO - ================================================================================
+2025-12-04 20:53:20,490 - app_logger - INFO - ================================================================================
+2025-12-04 20:53:30,278 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "02b3e053-14c9-4b70-814b-a617f08de1a7",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "41"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com"
+}
+2025-12-04 20:53:30,279 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/request-otp Status: 404 Time: 1.32ms Response: {
+  "detail": "Not Found"
+}
+2025-12-04 20:53:30,279 - app_logger - INFO - ================================================================================
+2025-12-04 20:53:30,279 - app_logger - INFO - ================================================================================
+2025-12-04 20:54:15,249 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "7bf9ff55-5a2a-4cc3-9ba4-0dbc055068d3",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "40"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.om"
+}
+2025-12-04 20:54:15,251 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/password/request-otp Status: 405 Time: 1.81ms Response: {
+  "detail": "Method Not Allowed"
+}
+2025-12-04 20:54:15,251 - app_logger - INFO - ================================================================================
+2025-12-04 20:54:15,251 - app_logger - INFO - ================================================================================
+2025-12-04 20:54:25,260 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "9a6ce37d-7baa-4896-90dc-42902500975e",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "40"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.om"
+}
+2025-12-04 20:54:25,273 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 404 Time: 13.25ms Response: {
+  "detail": "Email not found"
+}
+2025-12-04 20:54:25,273 - app_logger - INFO - ================================================================================
+2025-12-04 20:54:25,273 - app_logger - INFO - ================================================================================
+2025-12-04 20:54:36,514 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "44248701-640b-45e2-b7bb-8ccd4c4ae2ae",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "41"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com"
+}
+2025-12-04 20:54:38,087 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 200 Time: 1573.13ms Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-04 20:54:38,087 - app_logger - INFO - ================================================================================
+2025-12-04 20:54:38,087 - app_logger - INFO - ================================================================================
+2025-12-04 20:55:52,561 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "17d1bc3b-6556-49b1-bbf2-8c14c7fe4e04",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "102"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "653890",
+  "new_password": "salmalovesmazen"
+}
+2025-12-04 20:55:52,562 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/password/reset-password Status: 405 Time: 1.20ms Response: {
+  "detail": "Method Not Allowed"
+}
+2025-12-04 20:55:52,562 - app_logger - INFO - ================================================================================
+2025-12-04 20:55:52,562 - app_logger - INFO - ================================================================================
+2025-12-04 20:55:57,869 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "dff5a0e3-283e-4c1d-9574-098ca19b4fe4",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "102"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "653890",
+  "new_password": "salmalovesmazen"
+}
+2025-12-04 20:55:57,874 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 400 Time: 4.62ms Response: {
+  "detail": "Invalid OTP"
+}
+2025-12-04 20:55:57,874 - app_logger - INFO - ================================================================================
+2025-12-04 20:55:57,874 - app_logger - INFO - ================================================================================
+2025-12-04 20:56:48,249 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "a92ecc7f-462c-440b-b5b5-62031b7ae39a",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "102"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "653891",
+  "new_password": "salmalovesmazen"
+}
+2025-12-04 20:56:48,473 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 200 Time: 223.93ms Response: {
+  "message": "Password reset successfully"
+}
+2025-12-04 20:56:48,473 - app_logger - INFO - ================================================================================
+2025-12-04 20:56:48,473 - app_logger - INFO - ================================================================================
+2025-12-04 20:57:18,188 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/docs
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "cache-control": "max-age=0",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-04 20:57:18,189 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/docs Status: 200 Time: 0.54ms Response: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css">
+    <link rel="shortcut icon" href="https://fastapi.tiangolo.com/img/favicon.png">
+    <title>FastAPI - Swagger UI</title>
+    </head>
+    <body>
+    <div id="swagger-ui">
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+    <!-- `SwaggerUIBundle` is now available on the page -->
+    <script>
+    const ui = SwaggerUIBundle({
+        url: '/openapi.json',
+    "dom_id": "#swagger-ui",
+"layout": "BaseLayout",
+"deepLinking": true,
+"showExtensions": true,
+"showCommonExtensions": true,
+oauth2RedirectUrl: window.location.origin + '/docs/oauth2-redirect',
+    presets: [
+        SwaggerUIBundle.presets.apis,
+        SwaggerUIBundle.SwaggerUIStandalonePreset
+        ],
+    })
+    </script>
+    </body>
+    </html>
+    
+2025-12-04 20:57:18,189 - app_logger - INFO - ================================================================================
+2025-12-04 20:57:18,189 - app_logger - INFO - ================================================================================
+2025-12-04 20:57:18,401 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/openapi.json
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json,*/*",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "cors",
+  "sec-fetch-dest": "empty",
+  "referer": "http://127.0.0.1:8000/docs",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-04 20:57:18,471 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/openapi.json Status: 200 Time: 69.12ms Response: {
+  "openapi": "3.1.0",
+  "info": {
+    "title": "FastAPI",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "Root",
+        "operationId": "root__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/login": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Login",
+        "operationId": "login_login_post",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_login_login_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+          ...(truncated)
+2025-12-04 20:57:18,471 - app_logger - INFO - ================================================================================
+2025-12-04 20:57:18,471 - app_logger - INFO - ================================================================================
+2025-12-04 21:00:03,501 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "9fc5c908-d04e-45a0-a37a-bc4862f3769f",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "41"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com"
+}
+2025-12-04 21:00:05,584 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 200 Time: 2082.82ms Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-04 21:00:05,585 - app_logger - INFO - ================================================================================
+2025-12-04 21:00:05,585 - app_logger - INFO - ================================================================================
+2025-12-04 21:01:35,268 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "48e40306-c9cd-4bac-ac0f-cec0c0449dd8",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "68"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "857241"
+}
+2025-12-04 21:01:35,269 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 422 Time: 1.40ms Response: {
+  "detail": [
+    {
+      "type": "missing",
+      "loc": [
+        "body",
+        "new_password"
+      ],
+      "msg": "Field required",
+      "input": {
+        "email": "salmaadel2206@gmail.com",
+        "otp": "857241"
+      }
+    }
+  ]
+}
+2025-12-04 21:01:35,269 - app_logger - INFO - ================================================================================
+2025-12-04 21:01:35,269 - app_logger - INFO - ================================================================================
+2025-12-04 21:01:47,293 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "f385fa0a-c346-48c8-acdd-465429dca4db",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "112"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "857241",
+  "new_password": "***"
+}
+2025-12-04 21:01:47,563 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 200 Time: 270.52ms Response: {
+  "message": "Password reset successfully"
+}
+2025-12-04 21:01:47,563 - app_logger - INFO - ================================================================================
+2025-12-04 21:01:47,563 - app_logger - INFO - ================================================================================
+2025-12-04 21:02:34,855 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "c6129a13-2095-4309-b894-58d14909f1e8",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "107"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "857241",
+  "new_password": "***"
+}
+2025-12-04 21:02:35,082 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 200 Time: 227.17ms Response: {
+  "message": "Password reset successfully"
+}
+2025-12-04 21:02:35,082 - app_logger - INFO - ================================================================================
+2025-12-04 21:02:35,082 - app_logger - INFO - ================================================================================
+2025-12-04 21:04:44,181 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "ca311eab-28dd-442a-a91e-744cf2ee16eb",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "41"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com"
+}
+2025-12-04 21:04:45,542 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 200 Time: 1361.23ms Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-04 21:04:45,543 - app_logger - INFO - ================================================================================
+2025-12-04 21:04:45,543 - app_logger - INFO - ================================================================================
+2025-12-04 21:07:11,232 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "1067264a-dbf3-47c6-8b06-9305d45ba3b7",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "108"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "",
+  "new_password": "***"
+}
+2025-12-04 21:07:11,237 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 400 Time: 5.47ms Response: {
+  "detail": "Invalid OTP"
+}
+2025-12-04 21:07:11,237 - app_logger - INFO - ================================================================================
+2025-12-04 21:07:11,237 - app_logger - INFO - ================================================================================
+2025-12-04 21:07:16,228 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "dac680fa-3e79-4be0-908b-ec53cdffa3a2",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "114"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "400887",
+  "new_password": "***"
+}
+2025-12-04 21:07:16,481 - app_logger - ERROR - Request error: Can't call Query.update() or Query.delete() when order_by() has been called
+2025-12-04 21:07:16,481 - app_logger - INFO - ================================================================================
+2025-12-04 21:09:18,444 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "ee623faa-4fb1-4b23-9686-adb75a582577",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "41"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com"
+}
+2025-12-04 21:09:22,619 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 200 Time: 4174.36ms Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-04 21:09:22,619 - app_logger - INFO - ================================================================================
+2025-12-04 21:09:22,619 - app_logger - INFO - ================================================================================
+2025-12-04 21:10:21,614 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "0aa62e4e-d997-41f7-b7be-2986a66223d1",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "114"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "428627",
+  "new_password": "***"
+}
+2025-12-04 21:10:21,863 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 200 Time: 249.50ms Response: {
+  "message": "Password reset successfully"
+}
+2025-12-04 21:10:21,863 - app_logger - INFO - ================================================================================
+2025-12-04 21:10:21,864 - app_logger - INFO - ================================================================================
+2025-12-04 21:10:44,024 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "16d374b8-32a2-4b00-b94e-16deef6b0f54",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "111"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "428627",
+  "new_password": "***"
+}
+2025-12-04 21:10:44,028 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 400 Time: 3.53ms Response: {
+  "detail": "No OTP found for this email"
+}
+2025-12-04 21:10:44,028 - app_logger - INFO - ================================================================================
+2025-12-04 21:10:44,028 - app_logger - INFO - ================================================================================
+2025-12-04 21:14:14,974 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/
+Headers: {
+  "host": "127.0.0.1:8000",
+  "user-agent": "curl/8.17.0",
+  "accept": "*/*"
+}
+Query: {}
+Body: {}
+2025-12-04 21:14:14,995 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/ Status: 200 Time: 26.07ms Response: {
+  "Author": "Mazen Ahmed Haroon",
+  "Nickname": "M4ZiX",
+  "Links": {
+    "Website": "https://m4zix.github.io/",
+    "LinkedIn": "https://www.linkedin.com/in/mazenahmedharoon/",
+    "Email": "mazen.ahmed.haroon@gmail.com"
+  }
+}
+2025-12-04 21:14:14,995 - app_logger - INFO - ================================================================================
+2025-12-04 21:14:14,995 - app_logger - INFO - ================================================================================
+2025-12-04 21:23:19,519 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "6f7c163e-9171-4fdf-b938-591ccc16684f",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "111"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "428627",
+  "new_password": "***"
+}
+2025-12-04 21:23:19,976 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 400 Time: 476.55ms Response: {
+  "detail": "No OTP found for this email"
+}
+2025-12-04 21:23:19,976 - app_logger - INFO - ================================================================================
+2025-12-04 21:23:19,976 - app_logger - INFO - ================================================================================
+2025-12-04 21:23:54,933 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "fab7d480-7868-4d94-88b2-0187dc5ed4c8",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "111"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "428627",
+  "new_password": "***"
+}
+2025-12-04 21:23:54,938 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 400 Time: 5.10ms Response: {
+  "detail": "No OTP found for this email"
+}
+2025-12-04 21:23:54,938 - app_logger - INFO - ================================================================================
+2025-12-04 21:23:54,938 - app_logger - INFO - ================================================================================
+2025-12-04 21:34:34,485 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "7fda6fa1-4f25-48a7-a3a3-5bd6731ca318",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "111"
+}
+Query: {}
+Body: {
+  "email": "salmaadel2206@gmail.com",
+  "otp": "428627",
+  "new_password": "***"
+}
+2025-12-04 21:34:34,541 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 400 Time: 55.81ms Response: {
+  "detail": "No OTP found for this email"
+}
+2025-12-04 21:34:34,542 - app_logger - INFO - ================================================================================
+2025-12-04 21:34:34,542 - app_logger - INFO - ================================================================================

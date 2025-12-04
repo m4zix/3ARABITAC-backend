@@ -10,7 +10,8 @@ class Settings(BaseSettings):
     secret_key: str
     token_algorithm: str
     access_token_expire_minutes: int
-
+    sender_password: str
+    
     class Config:
         env_file = ".env"
 

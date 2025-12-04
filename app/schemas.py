@@ -1,4 +1,4 @@
-from typing import Optional
+from typing import List, Optional
 from pydantic import BaseModel, EmailStr, field_validator
 from datetime import date, datetime
 
@@ -87,6 +87,23 @@ class AdminUpdateUser(UserUpdate):
 # -----------------------------------------------------
 # Car Schemas
 # -----------------------------------------------------
+
+
+class CarImageBase(BaseModel):
+    img_url: str
+
+
+class CarImageCreate(CarImageBase):
+    pass
+
+
+class CarImageOut(CarImageBase):
+    id: int
+
+    class Config:
+        from_attributes = True
+
+
 class CarCreate(BaseModel):
     brand: str
     model: str
@@ -98,7 +115,7 @@ class CarCreate(BaseModel):
     transmission: str
     body: str
     description: str
-    img: str
+    images: List[CarImageCreate]
     brand_logo: str
     is_available: Optional[bool] = True
 
@@ -129,6 +146,7 @@ class CarUpdate(BaseModel):
     body: Optional[str] = None
     description: Optional[str] = None
     img: Optional[str] = None
+    images: Optional[List[CarImageCreate]] = None
     brand_logo: Optional[str] = None
 
 
@@ -165,3 +183,16 @@ class TokenData(BaseModel):
 class Token(BaseModel):
     access_token: str
     token_type: str
+
+
+# --------------------------
+
+
+class OTPRequest(BaseModel):
+    email: EmailStr
+
+
+class OTPVerify(BaseModel):
+    email: EmailStr
+    otp: str
+    new_password: str

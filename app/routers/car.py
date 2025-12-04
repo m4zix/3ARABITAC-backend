@@ -1,6 +1,6 @@
 from fastapi import APIRouter, Depends, HTTPException, Response, status
 from sqlalchemy.orm import Session
-from typing import Optional
+from typing import List, Optional
 
 from app import models, schemas, oauth2
 from ..database import get_db
@@ -14,8 +14,14 @@ def add_car(
     db: Session = Depends(get_db),
     current_user=Depends(oauth2.require_role("Admin")),
 ):
-    new_car = models.Car(**car.dict())
+    new_car = models.Car(**car.dict(exclude={"images"}))
     db.add(new_car)
+    db.commit()
+
+    for img in car.images:
+        car_image = models.CarImage(car_id=new_car.id, img_url=img.img_url)
+        db.add(car_image)
+
     db.commit()
     db.refresh(new_car)
     return new_car
@@ -121,7 +127,7 @@ def delete_car(
     return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
-@router.get("/")
+@router.get("/", response_model=List[schemas.CarOut])
 def get_cars(
     db: Session = Depends(get_db),
     current_user=Depends(oauth2.get_current_user),

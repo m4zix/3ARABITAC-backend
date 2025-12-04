@@ -1,0 +1,393 @@
+2025-12-03 12:22:31,686 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "477e6a99-d911-40b2-81dc-f5c1c215f68a",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "109"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "m4zix@m4zix.com",
+  "password": "***",
+  "phone_number": "201234567890"
+}
+2025-12-03 12:22:31,709 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 400 Time: 23.58ms Response: {
+  "detail": "Email already registered"
+}
+2025-12-03 12:23:00,378 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/docs
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "cache-control": "max-age=0",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:23:00,378 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/docs Status: 200 Time: 0.68ms Response: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css">
+    <link rel="shortcut icon" href="https://fastapi.tiangolo.com/img/favicon.png">
+    <title>FastAPI - Swagger UI</title>
+    </head>
+    <body>
+    <div id="swagger-ui">
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+    <!-- `SwaggerUIBundle` is now available on the page -->
+    <script>
+    const ui = SwaggerUIBundle({
+        url: '/openapi.json',
+    "dom_id": "#swagger-ui",
+"layout": "BaseLayout",
+"deepLinking": true,
+"showExtensions": true,
+"showCommonExtensions": true,
+oauth2RedirectUrl: window.location.origin + '/docs/oauth2-redirect',
+    presets: [
+        SwaggerUIBundle.presets.apis,
+        SwaggerUIBundle.SwaggerUIStandalonePreset
+        ],
+    })
+    </script>
+    </body>
+    </html>
+    
+2025-12-03 12:23:00,472 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/openapi.json
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json,*/*",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "cors",
+  "sec-fetch-dest": "empty",
+  "referer": "http://127.0.0.1:8000/docs",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:23:00,532 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/openapi.json Status: 200 Time: 59.27ms Response: {
+  "openapi": "3.1.0",
+  "info": {
+    "title": "FastAPI",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/error": {
+      "get": {
+        "summary": "Error",
+        "operationId": "error_error_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/": {
+      "get": {
+        "summary": "Root",
+        "operationId": "root__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/login": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Login",
+        "operationId": "login_login_post",
+        "requestBody": {
+          "content": {
+    ...(truncated)
+2025-12-03 12:23:12,793 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/error
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "none",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:23:12,794 - app_logger - ERROR - Request error: division by zero
+2025-12-03 12:23:12,843 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/favicon.ico
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "no-cors",
+  "sec-fetch-dest": "image",
+  "referer": "http://127.0.0.1:8000/error",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:23:12,844 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/favicon.ico Status: 404 Time: 0.82ms Response: {
+  "detail": "Not Found"
+}
+2025-12-03 12:23:16,550 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/error/
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "none",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:23:16,551 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/error/ Status: 307 Time: 0.71ms Response: {}
+2025-12-03 12:23:16,555 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/error
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "none",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:23:16,556 - app_logger - ERROR - Request error: division by zero
+2025-12-03 12:24:17,292 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/error
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "cache-control": "max-age=0",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "none",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:24:17,293 - app_logger - ERROR - Request error: division by zero
+2025-12-03 12:24:43,510 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/error
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "cache-control": "max-age=0",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "none",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:24:43,511 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/error Status: 404 Time: 0.63ms Response: {
+  "detail": "Not Found"
+}
+2025-12-03 12:24:54,556 - app_logger - INFO - Incoming request: GET http://127.0.0.1:8000/
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "none",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-03 12:24:54,557 - app_logger - INFO - Completed request: GET http://127.0.0.1:8000/ Status: 200 Time: 1.12ms Response: {
+  "Author": "Mazen Ahmed Haroon",
+  "Nickname": "M4ZiX",
+  "Links": {
+    "Website": "https://m4zix.github.io/",
+    "LinkedIn": "https://www.linkedin.com/in/mazenahmedharoon/",
+    "Email": "mazen.ahmed.haroon@gmail.com"
+  }
+}
+2025-12-03 12:28:42,666 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "4c80eaf5-4b30-4eed-bdc5-b5185c30fb9a",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "109"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "m4zix@m4zix.com",
+  "password": "***",
+  "phone_number": "201234567890"
+}
+2025-12-03 12:28:42,684 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 400 Time: 17.67ms Response: {
+  "detail": "Email already registered"
+}
+2025-12-03 12:28:42,684 - app_logger - INFO - ================================================================================
+2025-12-03 12:29:39,884 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "84cc39e7-e846-4ccd-9125-489509bc0f9b",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "109"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "m4zix@m4zix.com",
+  "password": "***",
+  "phone_number": "201234567890"
+}
+2025-12-03 12:29:39,902 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 400 Time: 18.37ms Response: {
+  "detail": "Email already registered"
+}
+2025-12-03 12:29:39,903 - app_logger - INFO - 
+
+2025-12-03 12:29:39,903 - app_logger - INFO - ================================================================================
+2025-12-03 12:30:42,896 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "dac37ecf-79f9-419c-b38b-5364e9fb5616",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "109"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "m4zix@m4zix.com",
+  "password": "***",
+  "phone_number": "201234567890"
+}
+2025-12-03 12:30:42,916 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 400 Time: 19.78ms Response: {
+  "detail": "Email already registered"
+}
+2025-12-03 12:30:42,916 - app_logger - INFO - ================================================================================
+2025-12-03 12:30:42,916 - app_logger - INFO - ================================================================================
+2025-12-03 12:30:50,547 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "f6f0b2d2-1d5f-4215-ba7e-f467175e1683",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "109"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "m4zix@m4zix.com",
+  "password": "***",
+  "phone_number": "201234567890"
+}
+2025-12-03 12:30:50,562 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 400 Time: 15.84ms Response: {
+  "detail": "Email already registered"
+}
+2025-12-03 12:30:50,562 - app_logger - INFO - ================================================================================
+2025-12-03 12:30:50,562 - app_logger - INFO - ================================================================================
