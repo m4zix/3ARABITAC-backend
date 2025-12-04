@@ -9,7 +9,7 @@ from sqlalchemy import (
     TIMESTAMP,
     Date,
 )
-from sqlalchemy.sql import text
+from sqlalchemy.sql import text, func
 from sqlalchemy.orm import relationship
 from .database import Base
 
@@ -47,14 +47,14 @@ class User(Base):
     )
 
     created_at = Column(
-        TIMESTAMP(timezone=True),
-        nullable=False,
-        server_default=text("CURRENT_TIMESTAMP"),
+        TIMESTAMP(timezone=True), server_default=func.now(), nullable=False
     )
+
     updated_at = Column(
         TIMESTAMP(timezone=True),
+        server_default=func.now(),
+        onupdate=func.now(),
         nullable=False,
-        server_default=text("CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"),
     )
 
     role = relationship("Role")
@@ -79,14 +79,14 @@ class Car(Base):
     description = Column(Text, nullable=False)
 
     created_at = Column(
-        TIMESTAMP(timezone=True),
-        nullable=False,
-        server_default=text("CURRENT_TIMESTAMP"),
+        TIMESTAMP(timezone=True), server_default=func.now(), nullable=False
     )
+
     updated_at = Column(
         TIMESTAMP(timezone=True),
+        server_default=func.now(),
+        onupdate=func.now(),
         nullable=False,
-        server_default=text("CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"),
     )
 
     reservations = relationship("Reservation", back_populates="car")
@@ -128,7 +128,5 @@ class PasswordOTP(Base):
     expires_at = Column(TIMESTAMP(timezone=True), nullable=False)
 
     created_at = Column(
-        TIMESTAMP(timezone=True),
-        nullable=False,
-        server_default=text("CURRENT_TIMESTAMP"),
+        TIMESTAMP(timezone=True), server_default=func.now(), nullable=False
     )

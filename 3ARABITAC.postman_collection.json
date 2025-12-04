@@ -37,21 +37,19 @@
 							"urlencoded": [
 								{
 									"key": "username",
-									"value": "m4zix@m4zix.com"
+									"value": ""
 								},
 								{
 									"key": "password",
-									"value": "3arabitac&with&m4zix&h3h3h3"
+									"value": ""
 								}
 							]
 						},
 						"url": {
-							"raw": "http://localhost:8000/login",
-							"protocol": "http",
+							"raw": "{{URL}}/login",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"login"
 							]
@@ -76,7 +74,7 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"name\": \"Mazx\",\n  \"email\": \"mazx@example.com\",\n  \"password\": \"12345678\",\n  \"phone_number\": \"201234567890\"\n}"
+							"raw": "{\n  \"name\": \"\",\n  \"email\": \"\",\n  \"password\": \"\",\n  \"phone_number\": \"\"\n}"
 						},
 						"url": {
 							"raw": "http://localhost:8000/users/",
@@ -286,6 +284,88 @@
 						}
 					},
 					"response": []
+				},
+				{
+					"name": "Update Role",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "file",
+							"file": {}
+						},
+						"url": {
+							"raw": "http://localhost:8000/roles/3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"roles",
+								"3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Role",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:8000/roles/3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"roles",
+								"3"
+							]
+						}
+					},
+					"response": []
 				}
 			]
 		},
@@ -336,7 +416,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -354,7 +434,7 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"brand\": \"Toyota\",\n  \"model\": \"Corolla\",\n  \"year\": 2022,\n  \"status\": \"A\",\n  \"price\": 250000,\n  \"fuel\": \"Petrol\",\n  \"engine\": \"1600cc\",\n  \"transmission\": \"Automatic\",\n  \"body\": \"Sedan\",\n  \"description\": \"New car\",\n  \"img\": \"url\",\n  \"brand_logo\": \"url\"\n}"
+							"raw": "{\n  \"brand\": \"Toyota\",\n  \"model\": \"Corolla\",\n  \"year\": 2023,\n  \"status\": \"A\",\n  \"price\": 25000,\n  \"fuel\": \"Gasoline\",\n  \"engine\": \"1.8L\",\n  \"transmission\": \"Automatic\",\n  \"body\": \"Sedan\",\n  \"description\": \"A reliable and fuel-efficient car perfect for daily use.\",\n  \"brand_logo\": \"https://example.com/logos/toyota.png\",\n  \"is_available\": true,\n  \"images\": [\n    {\n      \"img_url\": \"https://example.com/images/car1.jpg\"\n    },\n    {\n      \"img_url\": \"https://example.com/images/car2.jpg\"\n    },\n    {\n      \"img_url\": \"https://example.com/images/car3.jpg\"\n    },\n    {\n      \"img_url\": \"https://example.com/images/car1.jpg\"\n    }\n  ]\n}\n"
 						},
 						"url": {
 							"raw": "http://localhost:8000/cars/",
@@ -366,6 +446,88 @@
 							"path": [
 								"cars",
 								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Car",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"brand\": \"Toyota\",\n  \"model\": \"Corolla\",\n  \"year\": 2022,\n  \"status\": \"A\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8000/cars/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"cars",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Car",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:8000/cars/2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"cars",
+								"2"
 							]
 						}
 					},
@@ -484,6 +646,65 @@
 							"path": [
 								"reservations",
 								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Password",
+			"item": [
+				{
+					"name": "OTP Request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\":\"\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/password/request-otp",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"password",
+								"request-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"\",\n    \"otp\": \"\",\n    \"new_password\": \"\"\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/password/reset-password",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"password",
+								"reset-password"
 							]
 						}
 					},
