@@ -2,8 +2,10 @@ from fastapi import APIRouter, Depends, HTTPException, Response, status
 from sqlalchemy.orm import Session
 from typing import List, Optional
 
-from app import models, schemas, oauth2
-from ..database import get_db
+import models
+import schemas
+import oauth2
+from database import get_db
 
 router = APIRouter(prefix="/cars", tags=["Cars"])
 

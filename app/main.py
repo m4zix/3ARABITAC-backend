@@ -1,8 +1,8 @@
-from app import database, models
-from .routers import auth, car, reservation, user, roles
+import database
+import models
+from routers import auth, car, reservation, user, roles
 from fastapi.middleware.cors import CORSMiddleware
-from . import logging_setup
-from .routers import password_otp
+import logging_setup
 
 models.Base.metadata.create_all(bind=database.engine)
 
@@ -31,7 +31,6 @@ def root():
 
 
 app.include_router(auth.router)
-app.include_router(password_otp.router)
 app.include_router(user.router)
 app.include_router(car.router)
 app.include_router(reservation.router)

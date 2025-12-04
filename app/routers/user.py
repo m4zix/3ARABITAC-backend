@@ -1,8 +1,11 @@
 from typing import List
 from fastapi import Response, status, HTTPException, Depends, APIRouter
-from app import models, schemas, utils, oauth2
+import models
+import schemas
+import utils
+import oauth2
 from sqlalchemy.orm import Session
-from ..database import get_db
+from database import get_db
 
 router = APIRouter(prefix="/users", tags=["Users"])
 

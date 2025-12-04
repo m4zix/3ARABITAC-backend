@@ -2,10 +2,9 @@ import smtplib
 from email.mime.text import MIMEText
 from . import config
 
-
 def send_email(to_email: str, subject: str, message: str):
     sender_email = "3arabitac@gmail.com"
-    sender_password = config.settings.sender_password
+    sender_password =  config.settings.sender_password # 
 
     msg = MIMEText(message)
     msg["Subject"] = subject

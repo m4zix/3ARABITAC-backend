@@ -1,10 +1,12 @@
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from datetime import datetime, timedelta
 
-from app import models, schemas, utils
-from app.database import get_db
-from app.email_service import send_email
+import models
+import schemas
+import utils
+from ..database import get_db
+from ..email_service import send_email
 
 router = APIRouter(prefix="/password", tags=["Password Reset via OTP"])
 

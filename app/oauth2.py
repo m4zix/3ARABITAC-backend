@@ -3,8 +3,10 @@ from datetime import datetime, timedelta
 from fastapi import Depends, status, HTTPException
 from sqlalchemy.orm import Session
 from fastapi.security import OAuth2PasswordBearer
-from app import models, schemas, database
-from .config import settings
+import models
+import schemas
+import database
+from config import settings
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="login")
 

@@ -11,7 +11,7 @@ from sqlalchemy import (
 )
 from sqlalchemy.sql import text, func
 from sqlalchemy.orm import relationship
-from .database import Base
+from database import Base
 
 
 class Role(Base):
