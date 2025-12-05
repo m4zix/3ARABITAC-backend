@@ -1,5 +1,6 @@
 from fastapi import Request
 from starlette.middleware.base import BaseHTTPMiddleware
+from starlette.responses import Response
 import json
 import time
 from .logger import logger, sanitize, truncate
@@ -7,7 +8,7 @@ from .logger import logger, sanitize, truncate
 
 class LoggingMiddleware(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next):
-        start = time.time()
+        start_time = time.time()
 
         # --- Read request body safely ---
         body_bytes = await request.body()
@@ -15,8 +16,6 @@ class LoggingMiddleware(BaseHTTPMiddleware):
             body = json.loads(body_bytes.decode("utf-8")) if body_bytes else {}
         except:
             body = body_bytes.decode("utf-8") if body_bytes else ""
-
-        # Sanitize
         sanitized_body = sanitize(body) if isinstance(body, dict) else body
         sanitized_headers = sanitize(dict(request.headers))
         sanitized_query = sanitize(dict(request.query_params))
@@ -28,44 +27,47 @@ class LoggingMiddleware(BaseHTTPMiddleware):
             f"Body: {sanitized_body}"
         )
 
-        # IMPORTANT: reset request body
+        # --- Fix for request body being consumed ---
         async def receive():
             return {"type": "http.request", "body": body_bytes}
 
         request._receive = receive
 
         # --- Call route handler ---
-        response = await call_next(request)
-
-        # --- Read response body ---
-        resp_body = b""
-        async for chunk in response.body_iterator:
-            resp_body += chunk
-
-        # Reconstruct response
-        response.body_iterator = iter([resp_body])
-
-        # Parse response
         try:
-            res_data = json.loads(resp_body.decode("utf-8")) if resp_body else {}
-        except:
-            res_data = resp_body.decode("utf-8") if resp_body else ""
+            response = await call_next(request)
+        except Exception as e:
+            logger.error(f"Request error: {e}")
+            raise e
 
-        sanitized_resp = (
-            sanitize(res_data) if isinstance(res_data, dict) else res_data
-        )
-        resp_str = truncate(
-            json.dumps(sanitized_resp, indent=2)
-            if isinstance(sanitized_resp, dict)
-            else str(sanitized_resp)
-        )
+        # --- Log response safely ---
+        # Only log if it's JSON/text, don't consume streaming/binary responses
+        if "application/json" in response.headers.get("content-type", ""):
+            resp_body = b""
+            async for chunk in response.body_iterator:
+                resp_body += chunk
+            response.body_iterator = iter([resp_body])
 
-        duration = (time.time() - start) * 1000
+            try:
+                resp_data = json.loads(resp_body.decode("utf-8"))
+            except:
+                resp_data = resp_body.decode("utf-8")
+            sanitized_resp = (
+                sanitize(resp_data) if isinstance(resp_data, dict) else resp_data
+            )
+            resp_str = truncate(
+                json.dumps(sanitized_resp, indent=2)
+                if isinstance(sanitized_resp, dict)
+                else str(sanitized_resp)
+            )
+        else:
+            resp_str = "<non-json response>"
 
+        process_time = (time.time() - start_time) * 1000
         logger.info(
             f"Completed {request.method} {request.url} "
             f"Status: {response.status_code} "
-            f"Time: {duration:.2f}ms\n"
+            f"Time: {process_time:.2f}ms\n"
             f"Response: {resp_str}"
         )
         logger.info("=" * 80)
