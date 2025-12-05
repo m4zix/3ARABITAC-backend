@@ -10,7 +10,7 @@ class LoggingMiddleware(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next):
         start_time = time.time()
 
-        # --- Read request body safely ---
+        # Read request body
         body_bytes = await request.body()
         try:
             body = json.loads(body_bytes.decode("utf-8")) if body_bytes else {}
@@ -27,26 +27,30 @@ class LoggingMiddleware(BaseHTTPMiddleware):
             f"Body: {sanitized_body}"
         )
 
-        # --- Fix for request body being consumed ---
+        # Restore request body for downstream
         async def receive():
             return {"type": "http.request", "body": body_bytes}
 
         request._receive = receive
 
-        # --- Call route handler ---
+        # Call next endpoint
         try:
             response = await call_next(request)
         except Exception as e:
             logger.error(f"Request error: {e}")
             raise e
 
-        # --- Log response safely ---
-        # Only log if it's JSON/text, don't consume streaming/binary responses
+        # Only handle JSON/text responses safely
+        resp_body = b""
         if "application/json" in response.headers.get("content-type", ""):
-            resp_body = b""
             async for chunk in response.body_iterator:
                 resp_body += chunk
-            response.body_iterator = iter([resp_body])
+
+            # Wrap in async generator for proper streaming
+            async def body_iterator_gen(resp_bytes: bytes):
+                yield resp_bytes
+
+            response.body_iterator = body_iterator_gen(resp_body)
 
             try:
                 resp_data = json.loads(resp_body.decode("utf-8"))
