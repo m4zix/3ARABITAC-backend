@@ -37,11 +37,11 @@
 							"urlencoded": [
 								{
 									"key": "username",
-									"value": ""
+									"value": "mazen.ahmed6002@gmail.com"
 								},
 								{
 									"key": "password",
-									"value": ""
+									"value": "123456789"
 								}
 							]
 						},
@@ -62,6 +62,41 @@
 		{
 			"name": "Users",
 			"item": [
+				{
+					"name": "User Profile",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{JWT}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{token}}"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:8000/users/profile",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"users",
+								"profile"
+							]
+						}
+					},
+					"response": []
+				},
 				{
 					"name": "Create User",
 					"request": {
@@ -99,7 +134,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1MjgyNzMwfQ.ik55c9mJFf-s-VW2Ya99LV2dxbXlhnCBggKIfgPlKKI",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -142,7 +177,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -168,41 +203,6 @@
 						}
 					},
 					"response": []
-				},
-				{
-					"name": "User Profile",
-					"request": {
-						"auth": {
-							"type": "bearer",
-							"bearer": [
-								{
-									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
-									"type": "string"
-								}
-							]
-						},
-						"method": "GET",
-						"header": [
-							{
-								"key": "Authorization",
-								"value": "Bearer {{token}}"
-							}
-						],
-						"url": {
-							"raw": "http://localhost:8000/users/profile",
-							"protocol": "http",
-							"host": [
-								"localhost"
-							],
-							"port": "8000",
-							"path": [
-								"users",
-								"profile"
-							]
-						}
-					},
-					"response": []
 				}
 			]
 		},
@@ -217,7 +217,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -251,7 +251,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -293,7 +293,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -310,8 +310,8 @@
 							}
 						],
 						"body": {
-							"mode": "file",
-							"file": {}
+							"mode": "raw",
+							"raw": "{\n    \"role\":\"manager\"\n}"
 						},
 						"url": {
 							"raw": "http://localhost:8000/roles/3",
@@ -336,7 +336,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -353,7 +353,7 @@
 							}
 						],
 						"url": {
-							"raw": "http://localhost:8000/roles/3",
+							"raw": "http://localhost:8000/roles/4",
 							"protocol": "http",
 							"host": [
 								"localhost"
@@ -361,7 +361,7 @@
 							"port": "8000",
 							"path": [
 								"roles",
-								"3"
+								"4"
 							]
 						}
 					},
@@ -375,6 +375,16 @@
 				{
 					"name": "Get Cars + Filters",
 					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{JWT}}",
+									"type": "string"
+								}
+							]
+						},
 						"method": "GET",
 						"header": [],
 						"url": {
@@ -389,18 +399,18 @@
 							],
 							"query": [
 								{
-									"key": "limit",
-									"value": "20",
-									"disabled": true
-								},
-								{
 									"key": "brand",
-									"value": "Toyota",
+									"value": "BMW",
 									"disabled": true
 								},
 								{
 									"key": "sort_price",
 									"value": "asc",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": "1",
 									"disabled": true
 								}
 							]
@@ -459,7 +469,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -502,7 +512,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -541,7 +551,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -559,7 +569,7 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"user_id\": 4,\n  \"car_id\": 1,\n  \"start_time\": \"2025-12-05\",\n  \"end_time\": \"2025-12-10\"\n}"
+							"raw": "{\n  \"car_id\": 3,\n  \"start_time\": \"2025-12-05\",\n  \"end_time\": \"2025-12-10\"\n}"
 						},
 						"url": {
 							"raw": "http://localhost:8000/cars/rent",
@@ -589,7 +599,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -624,7 +634,7 @@
 							"bearer": [
 								{
 									"key": "token",
-									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFkbWluIiwiZXhwIjoxNzY1Mjg0Mzc5fQ.BCBkFOBSG4VV9Y8zIPYk7gsd-4PWZvcH7jErZ5PvoCQ",
+									"value": "{{JWT}}",
 									"type": "string"
 								}
 							]
@@ -684,13 +694,13 @@
 					"response": []
 				},
 				{
-					"name": "New Request",
+					"name": "OTP Verification",
 					"request": {
 						"method": "POST",
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"email\": \"\",\n    \"otp\": \"\",\n    \"new_password\": \"\"\n    \n}",
+							"raw": "{\n    \"email\": \"mazen.ahmed6002@gmail.com\",\n    \"otp\": \"204377\",\n    \"new_password\": \"123456789\"\n    \n}",
 							"options": {
 								"raw": {
 									"language": "json"

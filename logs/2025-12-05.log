@@ -1,0 +1,2710 @@
+2025-12-05 15:19:30,988 - app_logger - INFO - Incoming request: GET http://0.0.0.0:8000/
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-05 15:19:30,990 - app_logger - INFO - Completed request: GET http://0.0.0.0:8000/ Status: 200 Time: 1.32ms Response: {
+  "Author": "Mazen Ahmed Haroon",
+  "Nickname": "M4ZiX",
+  "Links": {
+    "Website": "https://m4zix.github.io/",
+    "LinkedIn": "https://www.linkedin.com/in/mazenahmedharoon/",
+    "Email": "mazen.ahmed.haroon@gmail.com"
+  }
+}
+2025-12-05 15:19:30,990 - app_logger - INFO - ================================================================================
+2025-12-05 15:19:30,990 - app_logger - INFO - ================================================================================
+2025-12-05 15:19:31,180 - app_logger - INFO - Incoming request: GET http://0.0.0.0:8000/favicon.ico
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "referer": "http://0.0.0.0:8000/",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-05 15:19:31,181 - app_logger - INFO - Completed request: GET http://0.0.0.0:8000/favicon.ico Status: 404 Time: 1.22ms Response: {
+  "detail": "Not Found"
+}
+2025-12-05 15:19:31,181 - app_logger - INFO - ================================================================================
+2025-12-05 15:19:31,181 - app_logger - INFO - ================================================================================
+2025-12-05 15:19:37,489 - app_logger - INFO - Incoming request: GET http://0.0.0.0:8000/docs
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-05 15:19:37,490 - app_logger - INFO - Completed request: GET http://0.0.0.0:8000/docs Status: 200 Time: 0.80ms Response: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css">
+    <link rel="shortcut icon" href="https://fastapi.tiangolo.com/img/favicon.png">
+    <title>3ARABITAC API - Swagger UI</title>
+    </head>
+    <body>
+    <div id="swagger-ui">
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+    <!-- `SwaggerUIBundle` is now available on the page -->
+    <script>
+    const ui = SwaggerUIBundle({
+        url: '/openapi.json',
+    "dom_id": "#swagger-ui",
+"layout": "BaseLayout",
+"deepLinking": true,
+"showExtensions": true,
+"showCommonExtensions": true,
+oauth2RedirectUrl: window.location.origin + '/docs/oauth2-redirect',
+    presets: [
+        SwaggerUIBundle.presets.apis,
+        SwaggerUIBundle.SwaggerUIStandalonePreset
+        ],
+    })
+    </script>
+    </body>
+    </html>
+    
+2025-12-05 15:19:37,490 - app_logger - INFO - ================================================================================
+2025-12-05 15:19:37,490 - app_logger - INFO - ================================================================================
+2025-12-05 15:19:38,160 - app_logger - INFO - Incoming request: GET http://0.0.0.0:8000/openapi.json
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json,*/*",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "referer": "http://0.0.0.0:8000/docs",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-05 15:19:38,211 - app_logger - INFO - Completed request: GET http://0.0.0.0:8000/openapi.json Status: 200 Time: 50.34ms Response: {
+  "openapi": "3.1.0",
+  "info": {
+    "title": "3ARABITAC API",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/login": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Login",
+        "operationId": "login_login_post",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_login_login_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Token"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+       ...(truncated)
+2025-12-05 15:19:38,212 - app_logger - INFO - ================================================================================
+2025-12-05 15:19:38,212 - app_logger - INFO - ================================================================================
+2025-12-05 15:22:42,067 - app_logger - INFO - Incoming request: GET http://0.0.0.0:8000/docs
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "cache-control": "max-age=0",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-05 15:22:42,068 - app_logger - INFO - Completed request: GET http://0.0.0.0:8000/docs Status: 200 Time: 0.40ms Response: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css">
+    <link rel="shortcut icon" href="https://fastapi.tiangolo.com/img/favicon.png">
+    <title>3ARABITAC API - Swagger UI</title>
+    </head>
+    <body>
+    <div id="swagger-ui">
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+    <!-- `SwaggerUIBundle` is now available on the page -->
+    <script>
+    const ui = SwaggerUIBundle({
+        url: '/openapi.json',
+    "dom_id": "#swagger-ui",
+"layout": "BaseLayout",
+"deepLinking": true,
+"showExtensions": true,
+"showCommonExtensions": true,
+oauth2RedirectUrl: window.location.origin + '/docs/oauth2-redirect',
+    presets: [
+        SwaggerUIBundle.presets.apis,
+        SwaggerUIBundle.SwaggerUIStandalonePreset
+        ],
+    })
+    </script>
+    </body>
+    </html>
+    
+2025-12-05 15:22:42,068 - app_logger - INFO - ================================================================================
+2025-12-05 15:22:42,068 - app_logger - INFO - ================================================================================
+2025-12-05 15:22:42,173 - app_logger - INFO - Incoming request: GET http://0.0.0.0:8000/openapi.json
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json,*/*",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "referer": "http://0.0.0.0:8000/docs",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-05 15:22:42,175 - app_logger - INFO - Completed request: GET http://0.0.0.0:8000/openapi.json Status: 200 Time: 0.77ms Response: {
+  "openapi": "3.1.0",
+  "info": {
+    "title": "3ARABITAC API",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/login": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Login",
+        "operationId": "login_login_post",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_login_login_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Token"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+       ...(truncated)
+2025-12-05 15:22:42,175 - app_logger - INFO - ================================================================================
+2025-12-05 15:22:42,175 - app_logger - INFO - ================================================================================
+2025-12-05 15:23:24,845 - app_logger - INFO - Incoming request: GET http://0.0.0.0:8000/docs
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "cache-control": "max-age=0",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-05 15:23:24,846 - app_logger - INFO - Completed request: GET http://0.0.0.0:8000/docs Status: 200 Time: 0.43ms Response: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css">
+    <link rel="shortcut icon" href="https://fastapi.tiangolo.com/img/favicon.png">
+    <title>3ARABITAC API - Swagger UI</title>
+    </head>
+    <body>
+    <div id="swagger-ui">
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+    <!-- `SwaggerUIBundle` is now available on the page -->
+    <script>
+    const ui = SwaggerUIBundle({
+        url: '/openapi.json',
+    "dom_id": "#swagger-ui",
+"layout": "BaseLayout",
+"deepLinking": true,
+"showExtensions": true,
+"showCommonExtensions": true,
+oauth2RedirectUrl: window.location.origin + '/docs/oauth2-redirect',
+    presets: [
+        SwaggerUIBundle.presets.apis,
+        SwaggerUIBundle.SwaggerUIStandalonePreset
+        ],
+    })
+    </script>
+    </body>
+    </html>
+    
+2025-12-05 15:23:24,846 - app_logger - INFO - ================================================================================
+2025-12-05 15:23:24,846 - app_logger - INFO - ================================================================================
+2025-12-05 15:23:24,948 - app_logger - INFO - Incoming request: GET http://0.0.0.0:8000/openapi.json
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json,*/*",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "referer": "http://0.0.0.0:8000/docs",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-05 15:23:25,024 - app_logger - INFO - Completed request: GET http://0.0.0.0:8000/openapi.json Status: 200 Time: 75.66ms Response: {
+  "openapi": "3.1.0",
+  "info": {
+    "title": "3ARABITAC API",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/": {
+      "get": {
+        "tags": [
+          "Author"
+        ],
+        "summary": "M4Zix",
+        "operationId": "m4zix__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/login": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Login",
+        "operationId": "login_login_post",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_login_login_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "S...(truncated)
+2025-12-05 15:23:25,025 - app_logger - INFO - ================================================================================
+2025-12-05 15:23:25,025 - app_logger - INFO - ================================================================================
+2025-12-05 15:23:31,437 - app_logger - INFO - Incoming request: GET http://0.0.0.0:8000/
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "referer": "http://0.0.0.0:8000/docs",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-05 15:23:31,438 - app_logger - INFO - Completed request: GET http://0.0.0.0:8000/ Status: 200 Time: 0.91ms Response: {
+  "Author": "Mazen Ahmed Haroon",
+  "Nickname": "M4ZiX",
+  "Links": {
+    "Website": "https://m4zix.github.io/",
+    "LinkedIn": "https://www.linkedin.com/in/mazenahmedharoon/",
+    "Email": "mazen.ahmed.haroon@gmail.com"
+  }
+}
+2025-12-05 15:23:31,438 - app_logger - INFO - ================================================================================
+2025-12-05 15:23:31,438 - app_logger - INFO - ================================================================================
+2025-12-05 15:28:07,671 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/login
+Headers: {
+  "content-type": "application/x-www-form-urlencoded",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "ef273e65-6c15-4e6f-962c-5607aa0026c0",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "64"
+}
+Query: {}
+Body: username=mazen.ahmed6002%40gmail.com&password=m4zix%26was%26here
+2025-12-05 15:28:08,478 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/login Status: 200 Time: 807.98ms Response: {
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzY1NTQ2MDg4fQ.gSzpzwwFirLdkYwMplA4lQROpH8xvjss6-s_HHB8mUE",
+  "token_type": "bearer"
+}
+2025-12-05 15:28:08,478 - app_logger - INFO - ================================================================================
+2025-12-05 15:28:08,478 - app_logger - INFO - ================================================================================
+2025-12-05 15:28:16,041 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "9ed70548-ffa1-481b-ac9c-375ee3ef588b",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "127"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "password": "***",
+  "phone_number": "201501600118"
+}
+2025-12-05 15:28:16,512 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 400 Time: 470.68ms Response: {
+  "detail": "Email already registered"
+}
+2025-12-05 15:28:16,512 - app_logger - INFO - ================================================================================
+2025-12-05 15:28:16,512 - app_logger - INFO - ================================================================================
+2025-12-05 15:28:33,960 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "f2484339-b257-478c-a75c-405026fbbf63",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "127"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "mazen.ahmed3186@gmail.com",
+  "password": "***",
+  "phone_number": "201501600118"
+}
+2025-12-05 15:28:35,268 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 201 Time: 1307.88ms Response: {
+  "id": 3,
+  "name": "m4zix",
+  "email": "mazen.ahmed3186@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 2,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 2,
+    "role": "user"
+  },
+  "created_at": "2025-12-05T13:28:34.042229Z",
+  "updated_at": "2025-12-05T13:28:34.042229Z"
+}
+2025-12-05 15:28:35,268 - app_logger - INFO - ================================================================================
+2025-12-05 15:28:35,268 - app_logger - INFO - ================================================================================
+2025-12-05 15:28:44,060 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/admin
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "ca5aa17d-239c-4170-85e3-efaddebb05e5",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "154"
+}
+Query: {}
+Body: {
+  "name": "Admin2",
+  "email": "aedmdn@example.com",
+  "password": "***",
+  "phone_number": "201234567890",
+  "role": "user",
+  "is_verified": true
+}
+2025-12-05 15:28:44,064 - app_logger - ERROR - Request error: module 'app.models' has no attribute 'User'
+2025-12-05 15:28:44,064 - app_logger - INFO - ================================================================================
+2025-12-05 15:29:29,750 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/admin
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "9f9762dd-afc3-40dd-a49e-d349c20ce137",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "154"
+}
+Query: {}
+Body: {
+  "name": "Admin2",
+  "email": "aedmdn@example.com",
+  "password": "***",
+  "phone_number": "201234567890",
+  "role": "user",
+  "is_verified": true
+}
+2025-12-05 15:29:30,197 - app_logger - INFO - Completed request: POST http://localhost:8000/users/admin Status: 401 Time: 447.32ms Response: {
+  "detail": "Could not validate credentials"
+}
+2025-12-05 15:29:30,197 - app_logger - INFO - ================================================================================
+2025-12-05 15:29:30,197 - app_logger - INFO - ================================================================================
+2025-12-05 15:29:40,639 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/admin
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "a473fe3b-9ad1-4f0b-949c-cb7bf3757979",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "154"
+}
+Query: {}
+Body: {
+  "name": "Admin2",
+  "email": "aedmdn@example.com",
+  "password": "***",
+  "phone_number": "201234567890",
+  "role": "user",
+  "is_verified": true
+}
+2025-12-05 15:29:41,220 - app_logger - INFO - Completed request: POST http://localhost:8000/users/admin Status: 403 Time: 580.59ms Response: {
+  "detail": "Not allowed"
+}
+2025-12-05 15:29:41,220 - app_logger - INFO - ================================================================================
+2025-12-05 15:29:41,220 - app_logger - INFO - ================================================================================
+2025-12-05 15:30:09,781 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/profile
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "3e60e09e-0961-44fe-8fa4-2299f1ee5c10",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:30:10,363 - app_logger - INFO - Completed request: GET http://localhost:8000/users/profile Status: 200 Time: 582.46ms Response: {
+  "id": 2,
+  "name": "m4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 1,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 1,
+    "role": "admin"
+  },
+  "created_at": "2025-12-04T21:14:49.172755Z",
+  "updated_at": "2025-12-04T21:14:49.172755Z"
+}
+2025-12-05 15:30:10,363 - app_logger - INFO - ================================================================================
+2025-12-05 15:30:10,364 - app_logger - INFO - ================================================================================
+2025-12-05 15:32:59,189 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/profile
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "80fb1501-e460-4ae3-bdf6-f1970a62326d",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:32:59,812 - app_logger - INFO - Completed request: GET http://localhost:8000/users/profile Status: 200 Time: 622.29ms Response: {
+  "id": 2,
+  "name": "m4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 1,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 1,
+    "role": "admin"
+  },
+  "created_at": "2025-12-04T21:14:49.172755Z",
+  "updated_at": "2025-12-04T21:14:49.172755Z"
+}
+2025-12-05 15:32:59,812 - app_logger - INFO - ================================================================================
+2025-12-05 15:32:59,812 - app_logger - INFO - ================================================================================
+2025-12-05 15:33:05,959 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/admin
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "9462a7ca-0bd8-469f-9491-545956620780",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "154"
+}
+Query: {}
+Body: {
+  "name": "Admin2",
+  "email": "aedmdn@example.com",
+  "password": "***",
+  "phone_number": "201234567890",
+  "role": "user",
+  "is_verified": true
+}
+2025-12-05 15:33:07,666 - app_logger - INFO - Completed request: POST http://localhost:8000/users/admin Status: 201 Time: 1707.26ms Response: {
+  "id": 4,
+  "name": "Admin2",
+  "email": "aedmdn@example.com",
+  "phone_number": "201234567890",
+  "role_id": 2,
+  "is_verified": true,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 2,
+    "role": "user"
+  },
+  "created_at": "2025-12-05T13:33:06.034511Z",
+  "updated_at": "2025-12-05T13:33:06.034511Z"
+}
+2025-12-05 15:33:07,667 - app_logger - INFO - ================================================================================
+2025-12-05 15:33:07,667 - app_logger - INFO - ================================================================================
+2025-12-05 15:33:29,931 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/admin
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "546c614c-a45a-473c-b591-cdf43223df3f",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:33:30,727 - app_logger - INFO - Completed request: GET http://localhost:8000/users/admin Status: 200 Time: 795.70ms Response: [{'id': 2, 'name': 'm4zix', 'email': 'mazen.ahmed6002@gmail.com', 'phone_number': '201501600118', 'role_id': 1, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 1, 'role': 'admin'}, 'created_at': '2025-12-04T21:14:49.172755Z', 'updated_at': '2025-12-04T21:14:49.172755Z'}, {'id': 3, 'name': 'm4zix', 'email': 'mazen.ahmed3186@gmail.com', 'phone_number': '201501600118', 'role_id': 2, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:28:34.042229Z', 'updated_at': '2025-12-05T13:28:34.042229Z'}, {'id': 4, 'name': 'Admin2', 'email': 'aedmdn@example.com', 'phone_number': '201234567890', 'role_id': 2, 'is_verified': True, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:33...(truncated)
+2025-12-05 15:33:30,727 - app_logger - INFO - ================================================================================
+2025-12-05 15:33:30,727 - app_logger - INFO - ================================================================================
+2025-12-05 15:33:59,946 - app_logger - INFO - Incoming request: GET http://localhost:8000/roles
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "6285e157-faec-435e-8e81-cec70471e35c",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:34:00,542 - app_logger - INFO - Completed request: GET http://localhost:8000/roles Status: 403 Time: 596.47ms Response: {
+  "detail": "Not allowed"
+}
+2025-12-05 15:34:00,542 - app_logger - INFO - ================================================================================
+2025-12-05 15:34:00,542 - app_logger - INFO - ================================================================================
+2025-12-05 15:34:06,389 - app_logger - INFO - Incoming request: GET http://localhost:8000/roles
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "5a7a1d14-be04-4624-ac39-f102e3de94be",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:34:06,983 - app_logger - INFO - Completed request: GET http://localhost:8000/roles Status: 200 Time: 594.08ms Response: [{'id': 2, 'role': 'user'}, {'id': 1, 'role': 'admin'}]
+2025-12-05 15:34:06,983 - app_logger - INFO - ================================================================================
+2025-12-05 15:34:06,983 - app_logger - INFO - ================================================================================
+2025-12-05 15:34:13,658 - app_logger - INFO - Incoming request: POST http://localhost:8000/roles
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "a275271b-eb5f-4cbd-b6c8-ba51da2ae63f",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "21"
+}
+Query: {}
+Body: {
+  "role": "Manager"
+}
+2025-12-05 15:34:14,256 - app_logger - INFO - Completed request: POST http://localhost:8000/roles Status: 403 Time: 597.77ms Response: {
+  "detail": "Not allowed"
+}
+2025-12-05 15:34:14,256 - app_logger - INFO - ================================================================================
+2025-12-05 15:34:14,256 - app_logger - INFO - ================================================================================
+2025-12-05 15:34:20,713 - app_logger - INFO - Incoming request: POST http://localhost:8000/roles
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "47fe40c4-a2b3-4e36-8da6-2a3fcbb8f1bd",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "21"
+}
+Query: {}
+Body: {
+  "role": "Manager"
+}
+2025-12-05 15:34:21,498 - app_logger - ERROR - Request error: (psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "roles_pkey"
+DETAIL:  Key (id)=(1) already exists.
+
+[SQL: INSERT INTO roles (role) VALUES (%(role)s) RETURNING roles.id]
+[parameters: {'role': 'Manager'}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-12-05 15:34:21,498 - app_logger - INFO - ================================================================================
+2025-12-05 15:36:36,189 - app_logger - INFO - Incoming request: POST http://localhost:8000/roles
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "244cdd44-1fc7-45a2-9abf-a91c4b4de832",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "21"
+}
+Query: {}
+Body: {
+  "role": "Manager"
+}
+2025-12-05 15:36:36,976 - app_logger - ERROR - Request error: (psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "roles_pkey"
+DETAIL:  Key (id)=(2) already exists.
+
+[SQL: INSERT INTO roles (role) VALUES (%(role)s) RETURNING roles.id]
+[parameters: {'role': 'Manager'}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-12-05 15:36:36,977 - app_logger - INFO - ================================================================================
+2025-12-05 15:38:38,757 - app_logger - INFO - Incoming request: POST http://localhost:8000/roles
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "e6084066-cac7-46de-a35c-755e74990dc3",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "21"
+}
+Query: {}
+Body: {
+  "role": "Manager"
+}
+2025-12-05 15:38:39,841 - app_logger - INFO - Completed request: POST http://localhost:8000/roles Status: 201 Time: 1084.21ms Response: {
+  "id": 3,
+  "role": "Manager"
+}
+2025-12-05 15:38:39,841 - app_logger - INFO - ================================================================================
+2025-12-05 15:38:39,841 - app_logger - INFO - ================================================================================
+2025-12-05 15:39:57,565 - app_logger - INFO - Incoming request: POST http://localhost:8000/roles
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "465d768e-5aa9-44a3-8e4e-06548d2479db",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "21"
+}
+Query: {}
+Body: {
+  "role": "Manager"
+}
+2025-12-05 15:39:58,605 - app_logger - INFO - Completed request: POST http://localhost:8000/roles Status: 201 Time: 1040.61ms Response: {
+  "id": 4,
+  "role": "Manager"
+}
+2025-12-05 15:39:58,605 - app_logger - INFO - ================================================================================
+2025-12-05 15:39:58,605 - app_logger - INFO - ================================================================================
+2025-12-05 15:42:30,832 - app_logger - INFO - Incoming request: POST http://localhost:8000/roles
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "ab154075-8a89-42fe-a5ac-c3bf3d5fca60",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "21"
+}
+Query: {}
+Body: {
+  "role": "Manager"
+}
+2025-12-05 15:42:31,575 - app_logger - INFO - Completed request: POST http://localhost:8000/roles Status: 400 Time: 742.93ms Response: {
+  "detail": "Role already exist"
+}
+2025-12-05 15:42:31,575 - app_logger - INFO - ================================================================================
+2025-12-05 15:42:31,575 - app_logger - INFO - ================================================================================
+2025-12-05 15:42:46,001 - app_logger - INFO - Incoming request: DELETE http://localhost:8000/roles/4
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "7dba7680-e9f5-460b-a80d-b8a153680eb8",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:42:46,582 - app_logger - INFO - Completed request: DELETE http://localhost:8000/roles/4 Status: 403 Time: 581.88ms Response: {
+  "detail": "Not allowed"
+}
+2025-12-05 15:42:46,583 - app_logger - INFO - ================================================================================
+2025-12-05 15:42:46,583 - app_logger - INFO - ================================================================================
+2025-12-05 15:42:53,983 - app_logger - INFO - Incoming request: DELETE http://localhost:8000/roles/4
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "60c7a309-2b20-4d99-83e1-a345aaba8ea9",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:42:54,861 - app_logger - INFO - Completed request: DELETE http://localhost:8000/roles/4 Status: 204 Time: 877.94ms Response: {}
+2025-12-05 15:42:54,861 - app_logger - INFO - ================================================================================
+2025-12-05 15:42:54,861 - app_logger - INFO - ================================================================================
+2025-12-05 15:42:59,339 - app_logger - INFO - Incoming request: GET http://localhost:8000/roles
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "acd0f964-ba3c-434b-bc11-5dd88e1cd4b9",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:42:59,924 - app_logger - INFO - Completed request: GET http://localhost:8000/roles Status: 200 Time: 584.23ms Response: [{'id': 2, 'role': 'user'}, {'id': 1, 'role': 'admin'}, {'id': 3, 'role': 'Manager'}]
+2025-12-05 15:42:59,924 - app_logger - INFO - ================================================================================
+2025-12-05 15:42:59,924 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:25,394 - app_logger - INFO - Incoming request: PUT http://localhost:8000/roles/3
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "df7655b5-3da7-48e3-b539-fc24d8957fe9",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "24"
+}
+Query: {}
+Body: {
+  "role": "manager"
+}
+2025-12-05 15:43:26,558 - app_logger - INFO - Completed request: PUT http://localhost:8000/roles/3 Status: 200 Time: 1164.28ms Response: {
+  "role": "manager",
+  "id": 3
+}
+2025-12-05 15:43:26,558 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:26,558 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:29,624 - app_logger - INFO - Incoming request: GET http://localhost:8000/roles
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "c4caf0c8-b72a-4e88-8624-fc3ace2a4429",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:43:30,210 - app_logger - INFO - Completed request: GET http://localhost:8000/roles Status: 200 Time: 585.58ms Response: [{'id': 2, 'role': 'user'}, {'id': 1, 'role': 'admin'}, {'id': 3, 'role': 'manager'}]
+2025-12-05 15:43:30,210 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:30,210 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:51,845 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars
+Headers: {
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "e768fc25-46c8-4086-89fe-bc2cbe341648",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:43:51,845 - app_logger - INFO - Completed request: GET http://localhost:8000/cars Status: 307 Time: 0.41ms Response: {}
+2025-12-05 15:43:51,846 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:51,846 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:51,847 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars/
+Headers: {
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "e768fc25-46c8-4086-89fe-bc2cbe341648",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "referer": "http://localhost:8000/cars",
+  "host": "localhost:8000"
+}
+Query: {}
+Body: {}
+2025-12-05 15:43:51,848 - app_logger - INFO - Completed request: GET http://localhost:8000/cars/ Status: 401 Time: 0.62ms Response: {
+  "detail": "Not authenticated"
+}
+2025-12-05 15:43:51,848 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:51,848 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:58,078 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "e852dc52-31e6-4516-a038-f8df13fd550c",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:43:58,079 - app_logger - INFO - Completed request: GET http://localhost:8000/cars Status: 307 Time: 0.82ms Response: {}
+2025-12-05 15:43:58,079 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:58,079 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:58,081 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars/
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "e852dc52-31e6-4516-a038-f8df13fd550c",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "referer": "http://localhost:8000/cars",
+  "host": "localhost:8000"
+}
+Query: {}
+Body: {}
+2025-12-05 15:43:58,529 - app_logger - INFO - Completed request: GET http://localhost:8000/cars/ Status: 200 Time: 447.82ms Response: []
+2025-12-05 15:43:58,529 - app_logger - INFO - ================================================================================
+2025-12-05 15:43:58,529 - app_logger - INFO - ================================================================================
+2025-12-05 15:44:15,979 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "3c2f4622-aa9b-4f02-9301-c9586212f672",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "636"
+}
+Query: {}
+Body: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2023,
+  "status": "A",
+  "price": 25000,
+  "fuel": "Gasoline",
+  "engine": "1.8L",
+  "transmission": "Automatic",
+  "body": "Sedan",
+  "description": "A reliable and fuel-efficient car perfect for daily use.",
+  "brand_logo": "https://example.com/logos/toyota.png",
+  "is_available": true,
+  "images": [
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car2.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car3.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    }
+  ]
+}
+2025-12-05 15:44:17,774 - app_logger - INFO - Completed request: POST http://localhost:8000/cars/ Status: 201 Time: 1794.73ms Response: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2023,
+  "status": "A",
+  "price": 25000.0,
+  "fuel": "Gasoline",
+  "engine": "1.8L",
+  "transmission": "Automatic",
+  "body": "Sedan",
+  "description": "A reliable and fuel-efficient car perfect for daily use.",
+  "images": [
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car2.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car3.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    }
+  ],
+  "brand_logo": "https://example.com/logos/toyota.png",
+  "is_available": true,
+  "id": 1,
+  "created_at": "2025-12-05T13:44:16.050719Z",
+  "updated_at": "2025-12-05T13:44:16.050719Z"
+}
+2025-12-05 15:44:17,774 - app_logger - INFO - ================================================================================
+2025-12-05 15:44:17,774 - app_logger - INFO - ================================================================================
+2025-12-05 15:44:31,189 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "021d217c-a383-4fd7-832e-6c43b1418f7d",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "346"
+}
+Query: {}
+Body: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2023,
+  "status": "A",
+  "price": 25000,
+  "fuel": "Gasoline",
+  "engine": "1.8L",
+  "transmission": "Automatic",
+  "body": "Sedan",
+  "description": "A reliable and fuel-efficient car perfect for daily use.",
+  "brand_logo": "https://example.com/logos/toyota.png",
+  "is_available": true
+}
+2025-12-05 15:44:31,765 - app_logger - INFO - Completed request: POST http://localhost:8000/cars/ Status: 422 Time: 575.54ms Response: {
+  "detail": [
+    {
+      "type": "missing",
+      "loc": [
+        "body",
+        "images"
+      ],
+      "msg": "Field required",
+      "input": {
+        "brand": "Toyota",
+        "model": "Corolla",
+        "year": 2023,
+        "status": "A",
+        "price": 25000,
+        "fuel": "Gasoline",
+        "engine": "1.8L",
+        "transmission": "Automatic",
+        "body": "Sedan",
+        "description": "A reliable and fuel-efficient car perfect for daily use.",
+        "brand_logo": "https://example.com/logos/toyota.png",
+        "is_available": true
+      }
+    }
+  ]
+}
+2025-12-05 15:44:31,765 - app_logger - INFO - ================================================================================
+2025-12-05 15:44:31,765 - app_logger - INFO - ================================================================================
+2025-12-05 15:44:41,276 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "4124e918-0ce7-4508-a7a2-765b106450e0",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "636"
+}
+Query: {}
+Body: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2023,
+  "status": "A",
+  "price": 25000,
+  "fuel": "Gasoline",
+  "engine": "1.8L",
+  "transmission": "Automatic",
+  "body": "Sedan",
+  "description": "A reliable and fuel-efficient car perfect for daily use.",
+  "brand_logo": "https://example.com/logos/toyota.png",
+  "is_available": true,
+  "images": [
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car2.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car3.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    }
+  ]
+}
+2025-12-05 15:44:43,008 - app_logger - INFO - Completed request: POST http://localhost:8000/cars/ Status: 201 Time: 1732.21ms Response: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2023,
+  "status": "A",
+  "price": 25000.0,
+  "fuel": "Gasoline",
+  "engine": "1.8L",
+  "transmission": "Automatic",
+  "body": "Sedan",
+  "description": "A reliable and fuel-efficient car perfect for daily use.",
+  "images": [
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car2.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car3.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    }
+  ],
+  "brand_logo": "https://example.com/logos/toyota.png",
+  "is_available": true,
+  "id": 2,
+  "created_at": "2025-12-05T13:44:41.347155Z",
+  "updated_at": "2025-12-05T13:44:41.347155Z"
+}
+2025-12-05 15:44:43,008 - app_logger - INFO - ================================================================================
+2025-12-05 15:44:43,008 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:14,065 - app_logger - INFO - Incoming request: PUT http://localhost:8000/cars/1
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "27247c80-562d-45f7-8906-1bc7e32ddc83",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "78"
+}
+Query: {}
+Body: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2022,
+  "status": "A"
+}
+2025-12-05 15:45:14,643 - app_logger - INFO - Completed request: PUT http://localhost:8000/cars/1 Status: 403 Time: 577.87ms Response: {
+  "detail": "Not allowed"
+}
+2025-12-05 15:45:14,643 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:14,643 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:20,949 - app_logger - INFO - Incoming request: PUT http://localhost:8000/cars/1
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "a1ecfdd5-c2e8-4c01-a0d2-960c33294e45",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "78"
+}
+Query: {}
+Body: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2022,
+  "status": "A"
+}
+2025-12-05 15:45:22,247 - app_logger - INFO - Completed request: PUT http://localhost:8000/cars/1 Status: 200 Time: 1297.59ms Response: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2022,
+  "status": "A",
+  "price": 25000.0,
+  "fuel": "Gasoline",
+  "engine": "1.8L",
+  "transmission": "Automatic",
+  "body": "Sedan",
+  "description": "A reliable and fuel-efficient car perfect for daily use.",
+  "images": [
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car2.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car3.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    }
+  ],
+  "brand_logo": "https://example.com/logos/toyota.png",
+  "is_available": true,
+  "id": 1,
+  "created_at": "2025-12-05T13:44:16.050719Z",
+  "updated_at": "2025-12-05T13:45:21.019843Z"
+}
+2025-12-05 15:45:22,247 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:22,247 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:28,605 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "80f69d6a-cd39-42ad-b320-d92766a95c8d",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:45:28,606 - app_logger - INFO - Completed request: GET http://localhost:8000/cars Status: 307 Time: 0.77ms Response: {}
+2025-12-05 15:45:28,606 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:28,606 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:28,608 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars/
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "80f69d6a-cd39-42ad-b320-d92766a95c8d",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "referer": "http://localhost:8000/cars",
+  "host": "localhost:8000"
+}
+Query: {}
+Body: {}
+2025-12-05 15:45:29,357 - app_logger - INFO - Completed request: GET http://localhost:8000/cars/ Status: 200 Time: 749.53ms Response: [{'brand': 'Toyota', 'model': 'Corolla', 'year': 2023, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg'}, {'img_url': 'https://example.com/images/car3.jpg'}, {'img_url': 'https://example.com/images/car1.jpg'}], 'brand_logo': 'https://example.com/logos/toyota.png', 'is_available': True, 'id': 2, 'created_at': '2025-12-05T13:44:41.347155Z', 'updated_at': '2025-12-05T13:44:41.347155Z'}, {'brand': 'Toyota', 'model': 'Corolla', 'year': 2022, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg...(truncated)
+2025-12-05 15:45:29,358 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:29,358 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:42,179 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars?limit=1
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "5326a3eb-326d-49bf-9e31-8f47d0a08744",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {
+  "limit": "1"
+}
+Body: {}
+2025-12-05 15:45:42,179 - app_logger - INFO - Completed request: GET http://localhost:8000/cars?limit=1 Status: 307 Time: 0.56ms Response: {}
+2025-12-05 15:45:42,179 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:42,179 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:42,181 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars/?limit=1
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "5326a3eb-326d-49bf-9e31-8f47d0a08744",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "referer": "http://localhost:8000/cars?limit=1",
+  "host": "localhost:8000"
+}
+Query: {
+  "limit": "1"
+}
+Body: {}
+2025-12-05 15:45:42,764 - app_logger - INFO - Completed request: GET http://localhost:8000/cars/?limit=1 Status: 200 Time: 582.98ms Response: [{'brand': 'Toyota', 'model': 'Corolla', 'year': 2023, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg'}, {'img_url': 'https://example.com/images/car3.jpg'}, {'img_url': 'https://example.com/images/car1.jpg'}], 'brand_logo': 'https://example.com/logos/toyota.png', 'is_available': True, 'id': 2, 'created_at': '2025-12-05T13:44:41.347155Z', 'updated_at': '2025-12-05T13:44:41.347155Z'}]
+2025-12-05 15:45:42,764 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:42,764 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:51,331 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars?brand=Toyota
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "ef05b7d5-df0f-4865-9566-7f06ca9b1278",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {
+  "brand": "Toyota"
+}
+Body: {}
+2025-12-05 15:45:51,332 - app_logger - INFO - Completed request: GET http://localhost:8000/cars?brand=Toyota Status: 307 Time: 0.68ms Response: {}
+2025-12-05 15:45:51,332 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:51,332 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:51,334 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars/?brand=Toyota
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "ef05b7d5-df0f-4865-9566-7f06ca9b1278",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "referer": "http://localhost:8000/cars?brand=Toyota",
+  "host": "localhost:8000"
+}
+Query: {
+  "brand": "Toyota"
+}
+Body: {}
+2025-12-05 15:45:52,062 - app_logger - INFO - Completed request: GET http://localhost:8000/cars/?brand=Toyota Status: 200 Time: 727.60ms Response: [{'brand': 'Toyota', 'model': 'Corolla', 'year': 2023, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg'}, {'img_url': 'https://example.com/images/car3.jpg'}, {'img_url': 'https://example.com/images/car1.jpg'}], 'brand_logo': 'https://example.com/logos/toyota.png', 'is_available': True, 'id': 2, 'created_at': '2025-12-05T13:44:41.347155Z', 'updated_at': '2025-12-05T13:44:41.347155Z'}, {'brand': 'Toyota', 'model': 'Corolla', 'year': 2022, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg...(truncated)
+2025-12-05 15:45:52,062 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:52,062 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:59,872 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars?brand=Toyot
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "45cbdd37-48ea-45bf-92d9-4c8377c8799e",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {
+  "brand": "Toyot"
+}
+Body: {}
+2025-12-05 15:45:59,873 - app_logger - INFO - Completed request: GET http://localhost:8000/cars?brand=Toyot Status: 307 Time: 0.57ms Response: {}
+2025-12-05 15:45:59,873 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:59,873 - app_logger - INFO - ================================================================================
+2025-12-05 15:45:59,874 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars/?brand=Toyot
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "45cbdd37-48ea-45bf-92d9-4c8377c8799e",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "referer": "http://localhost:8000/cars?brand=Toyot",
+  "host": "localhost:8000"
+}
+Query: {
+  "brand": "Toyot"
+}
+Body: {}
+2025-12-05 15:46:00,597 - app_logger - INFO - Completed request: GET http://localhost:8000/cars/?brand=Toyot Status: 200 Time: 722.40ms Response: [{'brand': 'Toyota', 'model': 'Corolla', 'year': 2023, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg'}, {'img_url': 'https://example.com/images/car3.jpg'}, {'img_url': 'https://example.com/images/car1.jpg'}], 'brand_logo': 'https://example.com/logos/toyota.png', 'is_available': True, 'id': 2, 'created_at': '2025-12-05T13:44:41.347155Z', 'updated_at': '2025-12-05T13:44:41.347155Z'}, {'brand': 'Toyota', 'model': 'Corolla', 'year': 2022, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg...(truncated)
+2025-12-05 15:46:00,597 - app_logger - INFO - ================================================================================
+2025-12-05 15:46:00,597 - app_logger - INFO - ================================================================================
+2025-12-05 15:46:08,788 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars?brand=BMW
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "77d110c0-4279-4a85-bc4b-29079f3de5fb",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {
+  "brand": "BMW"
+}
+Body: {}
+2025-12-05 15:46:08,789 - app_logger - INFO - Completed request: GET http://localhost:8000/cars?brand=BMW Status: 307 Time: 0.41ms Response: {}
+2025-12-05 15:46:08,789 - app_logger - INFO - ================================================================================
+2025-12-05 15:46:08,789 - app_logger - INFO - ================================================================================
+2025-12-05 15:46:08,791 - app_logger - INFO - Incoming request: GET http://localhost:8000/cars/?brand=BMW
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "77d110c0-4279-4a85-bc4b-29079f3de5fb",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "referer": "http://localhost:8000/cars?brand=BMW",
+  "host": "localhost:8000"
+}
+Query: {
+  "brand": "BMW"
+}
+Body: {}
+2025-12-05 15:46:09,225 - app_logger - INFO - Completed request: GET http://localhost:8000/cars/?brand=BMW Status: 200 Time: 434.60ms Response: []
+2025-12-05 15:46:09,226 - app_logger - INFO - ================================================================================
+2025-12-05 15:46:09,226 - app_logger - INFO - ================================================================================
+2025-12-05 15:46:21,400 - app_logger - INFO - Incoming request: DELETE http://localhost:8000/cars/2
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "702b7ed7-b02c-4922-9c1d-d021df7c1ccd",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:46:21,978 - app_logger - INFO - Completed request: DELETE http://localhost:8000/cars/2 Status: 403 Time: 577.83ms Response: {
+  "detail": "Not allowed"
+}
+2025-12-05 15:46:21,978 - app_logger - INFO - ================================================================================
+2025-12-05 15:46:21,978 - app_logger - INFO - ================================================================================
+2025-12-05 15:46:26,904 - app_logger - INFO - Incoming request: DELETE http://localhost:8000/cars/2
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "6e7bdab1-ebaa-491e-95b8-5af353998ce2",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 15:46:27,772 - app_logger - INFO - Completed request: DELETE http://localhost:8000/cars/2 Status: 204 Time: 867.85ms Response: {}
+2025-12-05 15:46:27,772 - app_logger - INFO - ================================================================================
+2025-12-05 15:46:27,772 - app_logger - INFO - ================================================================================
+2025-12-05 16:48:17,906 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/rent
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "c5ae8c34-af1f-44b6-89dd-103576c81310",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "75"
+}
+Query: {}
+Body: {
+  "car_id": 1,
+  "start_time": "2025-12-05",
+  "end_time": "2025-12-10"
+}
+2025-12-05 16:48:18,421 - app_logger - INFO - Completed request: POST http://localhost:8000/cars/rent Status: 422 Time: 515.77ms Response: {
+  "detail": [
+    {
+      "type": "missing",
+      "loc": [
+        "body",
+        "user_id"
+      ],
+      "msg": "Field required",
+      "input": {
+        "car_id": 1,
+        "start_time": "2025-12-05",
+        "end_time": "2025-12-10"
+      }
+    }
+  ]
+}
+2025-12-05 16:48:18,422 - app_logger - INFO - ================================================================================
+2025-12-05 16:48:18,422 - app_logger - INFO - ================================================================================
+2025-12-05 16:48:28,127 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/rent
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "edd140c3-5f5c-42d4-b83a-c3c7a1551d18",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "75"
+}
+Query: {}
+Body: {
+  "car_id": 1,
+  "start_time": "2025-12-05",
+  "end_time": "2025-12-10"
+}
+2025-12-05 16:48:28,634 - app_logger - INFO - Completed request: POST http://localhost:8000/cars/rent Status: 422 Time: 506.34ms Response: {
+  "detail": [
+    {
+      "type": "missing",
+      "loc": [
+        "body",
+        "user_id"
+      ],
+      "msg": "Field required",
+      "input": {
+        "car_id": 1,
+        "start_time": "2025-12-05",
+        "end_time": "2025-12-10"
+      }
+    }
+  ]
+}
+2025-12-05 16:48:28,635 - app_logger - INFO - ================================================================================
+2025-12-05 16:48:28,635 - app_logger - INFO - ================================================================================
+2025-12-05 16:49:12,065 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/rent
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "8121ca32-912b-4a58-bd5e-f6c0f652aefb",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "75"
+}
+Query: {}
+Body: {
+  "car_id": 1,
+  "start_time": "2025-12-05",
+  "end_time": "2025-12-10"
+}
+2025-12-05 16:49:12,535 - app_logger - ERROR - Request error: 'ReservationCreate' object has no attribute 'user_id'
+2025-12-05 16:49:12,535 - app_logger - INFO - ================================================================================
+2025-12-05 16:50:31,248 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/rent
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "a1e997dc-79bb-4e4a-9225-6c298ad89345",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "75"
+}
+Query: {}
+Body: {
+  "car_id": 1,
+  "start_time": "2025-12-05",
+  "end_time": "2025-12-10"
+}
+2025-12-05 16:50:31,733 - app_logger - ERROR - Request error: 'ReservationCreate' object has no attribute 'user_id'
+2025-12-05 16:50:31,734 - app_logger - INFO - ================================================================================
+2025-12-05 16:51:01,098 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/rent
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "5176dfd5-d2cb-4fee-9d1f-b8e7952cea8e",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "75"
+}
+Query: {}
+Body: {
+  "car_id": 1,
+  "start_time": "2025-12-05",
+  "end_time": "2025-12-10"
+}
+2025-12-05 16:51:01,587 - app_logger - ERROR - Request error: 'ReservationCreate' object has no attribute 'user_id'
+2025-12-05 16:51:01,588 - app_logger - INFO - ================================================================================
+2025-12-05 16:52:46,469 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/rent
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "aad9f383-d7f2-4ad0-b3b8-44679102617f",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "75"
+}
+Query: {}
+Body: {
+  "car_id": 1,
+  "start_time": "2025-12-05",
+  "end_time": "2025-12-10"
+}
+2025-12-05 16:52:47,459 - app_logger - ERROR - Request error: unsupported operand type(s) for ** or pow(): 'int' and 'dict'
+2025-12-05 16:52:47,459 - app_logger - INFO - ================================================================================
+2025-12-05 16:53:36,630 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/rent
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "c76b39db-6b30-400e-9842-d2065428e622",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "75"
+}
+Query: {}
+Body: {
+  "car_id": 1,
+  "start_time": "2025-12-05",
+  "end_time": "2025-12-10"
+}
+2025-12-05 16:53:38,561 - app_logger - INFO - Completed request: POST http://localhost:8000/cars/rent Status: 201 Time: 1930.55ms Response: {
+  "id": 1,
+  "user": {
+    "id": 4,
+    "name": "Admin2",
+    "email": "aedmdn@example.com",
+    "phone_number": "201234567890",
+    "role_id": 2,
+    "is_verified": true,
+    "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+    "role": {
+      "id": 2,
+      "role": "user"
+    },
+    "created_at": "2025-12-05T13:33:06.034511Z",
+    "updated_at": "2025-12-05T13:33:06.034511Z"
+  },
+  "car": {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2022,
+    "status": "A",
+    "price": 25000.0,
+    "fuel": "Gasoline",
+    "engine": "1.8L",
+    "transmission": "Automatic",
+    "body": "Sedan",
+    "description": "A reliable and fuel-efficient car perfect for daily use.",
+    "images": [
+      {
+        "img_url": "https://example.com/images/car1.jpg"
+      },
+      {
+        "img_url": "https://example.com/images/car2.jpg"
+      },
+      {
+        "img_url": "https://example.com/images/car3.jpg"
+      },
+      {
+        "img_url": "https...(truncated)
+2025-12-05 16:53:38,561 - app_logger - INFO - ================================================================================
+2025-12-05 16:53:38,561 - app_logger - INFO - ================================================================================
+2025-12-05 16:54:01,692 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/rent
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "9bdd0e53-c719-4cba-9680-e3843c9c2895",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "75"
+}
+Query: {}
+Body: {
+  "car_id": 1,
+  "start_time": "2025-12-05",
+  "end_time": "2025-12-10"
+}
+2025-12-05 16:54:02,413 - app_logger - INFO - Completed request: POST http://localhost:8000/cars/rent Status: 400 Time: 720.10ms Response: {
+  "detail": "Car with id 1 is not available"
+}
+2025-12-05 16:54:02,413 - app_logger - INFO - ================================================================================
+2025-12-05 16:54:02,413 - app_logger - INFO - ================================================================================
+2025-12-05 16:54:12,511 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "079a42bb-3f4e-4b7a-b49f-55bfcdd604f0",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "636"
+}
+Query: {}
+Body: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2023,
+  "status": "A",
+  "price": 25000,
+  "fuel": "Gasoline",
+  "engine": "1.8L",
+  "transmission": "Automatic",
+  "body": "Sedan",
+  "description": "A reliable and fuel-efficient car perfect for daily use.",
+  "brand_logo": "https://example.com/logos/toyota.png",
+  "is_available": true,
+  "images": [
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car2.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car3.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    }
+  ]
+}
+2025-12-05 16:54:14,261 - app_logger - INFO - Completed request: POST http://localhost:8000/cars/ Status: 201 Time: 1749.82ms Response: {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2023,
+  "status": "A",
+  "price": 25000.0,
+  "fuel": "Gasoline",
+  "engine": "1.8L",
+  "transmission": "Automatic",
+  "body": "Sedan",
+  "description": "A reliable and fuel-efficient car perfect for daily use.",
+  "images": [
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car2.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car3.jpg"
+    },
+    {
+      "img_url": "https://example.com/images/car1.jpg"
+    }
+  ],
+  "brand_logo": "https://example.com/logos/toyota.png",
+  "is_available": true,
+  "id": 3,
+  "created_at": "2025-12-05T14:54:12.583256Z",
+  "updated_at": "2025-12-05T14:54:12.583256Z"
+}
+2025-12-05 16:54:14,261 - app_logger - INFO - ================================================================================
+2025-12-05 16:54:14,261 - app_logger - INFO - ================================================================================
+2025-12-05 16:54:26,391 - app_logger - INFO - Incoming request: POST http://localhost:8000/cars/rent
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "b79d787d-bb2a-448e-ab2f-cf131f65b56c",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "75"
+}
+Query: {}
+Body: {
+  "car_id": 3,
+  "start_time": "2025-12-05",
+  "end_time": "2025-12-10"
+}
+2025-12-05 16:54:28,257 - app_logger - INFO - Completed request: POST http://localhost:8000/cars/rent Status: 201 Time: 1865.67ms Response: {
+  "id": 2,
+  "user": {
+    "id": 2,
+    "name": "m4zix",
+    "email": "mazen.ahmed6002@gmail.com",
+    "phone_number": "201501600118",
+    "role_id": 1,
+    "is_verified": false,
+    "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+    "role": {
+      "id": 1,
+      "role": "admin"
+    },
+    "created_at": "2025-12-04T21:14:49.172755Z",
+    "updated_at": "2025-12-04T21:14:49.172755Z"
+  },
+  "car": {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "status": "A",
+    "price": 25000.0,
+    "fuel": "Gasoline",
+    "engine": "1.8L",
+    "transmission": "Automatic",
+    "body": "Sedan",
+    "description": "A reliable and fuel-efficient car perfect for daily use.",
+    "images": [
+      {
+        "img_url": "https://example.com/images/car1.jpg"
+      },
+      {
+        "img_url": "https://example.com/images/car2.jpg"
+      },
+      {
+        "img_url": "https://example.com/images/car3.jpg"
+      },
+      {
+        "img_url"...(truncated)
+2025-12-05 16:54:28,257 - app_logger - INFO - ================================================================================
+2025-12-05 16:54:28,257 - app_logger - INFO - ================================================================================
+2025-12-05 16:55:12,547 - app_logger - INFO - Incoming request: GET http://localhost:8000/reservations/user
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "0a0ca8be-c21c-410d-80d1-6995d585ff52",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 16:55:13,484 - app_logger - INFO - Completed request: GET http://localhost:8000/reservations/user Status: 200 Time: 936.78ms Response: [{'id': 1, 'user': {'id': 4, 'name': 'Admin2', 'email': 'aedmdn@example.com', 'phone_number': '201234567890', 'role_id': 2, 'is_verified': True, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:33:06.034511Z', 'updated_at': '2025-12-05T13:33:06.034511Z'}, 'car': {'brand': 'Toyota', 'model': 'Corolla', 'year': 2022, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg'}, {'img_url': 'https://example.com/images/car3.jpg'}, {'img_url': 'https://example.com/images/car1.jpg'}], 'brand_logo': 'https://example.com/logos/toyota.png', 'is_available': False, 'id': 1, 'created_at': '2025-12-05T13:44:16.050719Z', 'updated_at': '2025-12-05T14:...(truncated)
+2025-12-05 16:55:13,484 - app_logger - INFO - ================================================================================
+2025-12-05 16:55:13,484 - app_logger - INFO - ================================================================================
+2025-12-05 16:55:20,063 - app_logger - INFO - Incoming request: GET http://localhost:8000/reservations/user
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "441d8384-c5dc-432a-8434-35c3db7eaffc",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 16:55:20,967 - app_logger - INFO - Completed request: GET http://localhost:8000/reservations/user Status: 200 Time: 904.77ms Response: [{'id': 2, 'user': {'id': 2, 'name': 'm4zix', 'email': 'mazen.ahmed6002@gmail.com', 'phone_number': '201501600118', 'role_id': 1, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 1, 'role': 'admin'}, 'created_at': '2025-12-04T21:14:49.172755Z', 'updated_at': '2025-12-04T21:14:49.172755Z'}, 'car': {'brand': 'Toyota', 'model': 'Corolla', 'year': 2023, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg'}, {'img_url': 'https://example.com/images/car3.jpg'}, {'img_url': 'https://example.com/images/car1.jpg'}], 'brand_logo': 'https://example.com/logos/toyota.png', 'is_available': False, 'id': 3, 'created_at': '2025-12-05T14:54:12.583256Z', 'updated_at': '2025-1...(truncated)
+2025-12-05 16:55:20,967 - app_logger - INFO - ================================================================================
+2025-12-05 16:55:20,967 - app_logger - INFO - ================================================================================
+2025-12-05 16:55:31,191 - app_logger - INFO - Incoming request: GET http://localhost:8000/reservations/
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "17941cd6-0e15-474e-aae9-55d3d0a04df7",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 16:55:31,790 - app_logger - INFO - Completed request: GET http://localhost:8000/reservations/ Status: 403 Time: 599.51ms Response: {
+  "detail": "Not allowed"
+}
+2025-12-05 16:55:31,790 - app_logger - INFO - ================================================================================
+2025-12-05 16:55:31,790 - app_logger - INFO - ================================================================================
+2025-12-05 16:55:35,990 - app_logger - INFO - Incoming request: GET http://localhost:8000/reservations/
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "09bb6bb3-196c-4b88-a6a6-812b955d5ce6",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 16:55:37,511 - app_logger - INFO - Completed request: GET http://localhost:8000/reservations/ Status: 200 Time: 1520.41ms Response: [{'id': 1, 'user': {'id': 4, 'name': 'Admin2', 'email': 'aedmdn@example.com', 'phone_number': '201234567890', 'role_id': 2, 'is_verified': True, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:33:06.034511Z', 'updated_at': '2025-12-05T13:33:06.034511Z'}, 'car': {'brand': 'Toyota', 'model': 'Corolla', 'year': 2022, 'status': 'A', 'price': 25000.0, 'fuel': 'Gasoline', 'engine': '1.8L', 'transmission': 'Automatic', 'body': 'Sedan', 'description': 'A reliable and fuel-efficient car perfect for daily use.', 'images': [{'img_url': 'https://example.com/images/car1.jpg'}, {'img_url': 'https://example.com/images/car2.jpg'}, {'img_url': 'https://example.com/images/car3.jpg'}, {'img_url': 'https://example.com/images/car1.jpg'}], 'brand_logo': 'https://example.com/logos/toyota.png', 'is_available': False, 'id': 1, 'created_at': '2025-12-05T13:44:16.050719Z', 'updated_at': '2025-12-05T14:...(truncated)
+2025-12-05 16:55:37,511 - app_logger - INFO - ================================================================================
+2025-12-05 16:55:37,511 - app_logger - INFO - ================================================================================
+2025-12-05 16:56:13,258 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "3e2624bb-3c19-4782-aa44-94de1ae6b6ca",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "18"
+}
+Query: {}
+Body: {
+  "email": ""
+}
+2025-12-05 16:56:13,259 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 404 Time: 0.72ms Response: {
+  "detail": "Not Found"
+}
+2025-12-05 16:56:13,259 - app_logger - INFO - ================================================================================
+2025-12-05 16:56:13,259 - app_logger - INFO - ================================================================================
+2025-12-05 16:56:27,964 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "9c21a4ec-4212-4d6b-b979-a65030243480",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {
+  "email": "mazen.ahmed6002@gmail.com"
+}
+2025-12-05 16:56:27,965 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 404 Time: 0.83ms Response: {
+  "detail": "Not Found"
+}
+2025-12-05 16:56:27,965 - app_logger - INFO - ================================================================================
+2025-12-05 16:56:27,965 - app_logger - INFO - ================================================================================
+2025-12-05 16:59:50,576 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "d234a5b9-093e-4d4d-b9ff-98c9e2bede87",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {
+  "email": "mazen.ahmed6002@gmail.com"
+}
+2025-12-05 16:59:50,577 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 404 Time: 1.07ms Response: {
+  "detail": "Not Found"
+}
+2025-12-05 16:59:50,577 - app_logger - INFO - ================================================================================
+2025-12-05 16:59:50,577 - app_logger - INFO - ================================================================================
+2025-12-05 17:04:17,623 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "e3b52e73-9f7a-46e3-b17b-352fa1e5efe8",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {
+  "email": "mazen.ahmed6002@gmail.com"
+}
+2025-12-05 17:04:19,692 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 200 Time: 2069.41ms Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-05 17:04:19,692 - app_logger - INFO - ================================================================================
+2025-12-05 17:04:19,692 - app_logger - INFO - ================================================================================
+2025-12-05 17:05:49,524 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "b69a67ef-f4d6-49be-89f8-8da9f98e4573",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "103"
+}
+Query: {}
+Body: {
+  "email": "mazen.ahmed6002@gmail.com",
+  "otp": "204377",
+  "new_password": "***"
+}
+2025-12-05 17:05:49,955 - app_logger - ERROR - Request error: can't compare offset-naive and offset-aware datetimes
+2025-12-05 17:05:49,955 - app_logger - INFO - ================================================================================
+2025-12-05 17:07:34,771 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "10fe095d-e3c6-4dd2-8f2e-f5bf88e7bf17",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "103"
+}
+Query: {}
+Body: {
+  "email": "mazen.ahmed6002@gmail.com",
+  "otp": "204377",
+  "new_password": "***"
+}
+2025-12-05 17:07:36,361 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 200 Time: 1590.50ms Response: {
+  "message": "Password reset successfully"
+}
+2025-12-05 17:07:36,361 - app_logger - INFO - ================================================================================
+2025-12-05 17:07:36,361 - app_logger - INFO - ================================================================================
+2025-12-05 17:07:46,163 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/login
+Headers: {
+  "content-type": "application/x-www-form-urlencoded",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "64cb1b2e-e49a-46e4-bde8-ab5df0451bbd",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "64"
+}
+Query: {}
+Body: username=mazen.ahmed6002%40gmail.com&password=m4zix%26was%26here
+2025-12-05 17:07:46,880 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/login Status: 403 Time: 715.99ms Response: {
+  "detail": "Invalid Credentials"
+}
+2025-12-05 17:07:46,880 - app_logger - INFO - ================================================================================
+2025-12-05 17:07:46,880 - app_logger - INFO - ================================================================================
+2025-12-05 17:07:52,264 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/login
+Headers: {
+  "content-type": "application/x-www-form-urlencoded",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "b70826e6-c7ab-4368-9297-89e963b814bf",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "55"
+}
+Query: {}
+Body: username=mazen.ahmed6002%40gmail.com&password=123456789
+2025-12-05 17:07:52,940 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/login Status: 200 Time: 675.94ms Response: {
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzY1NTUyMDcyfQ.VIDOeSaHDbP2VCJ6ZGnH8cvAhBRB-id2aNZ2mR-kVyU",
+  "token_type": "bearer"
+}
+2025-12-05 17:07:52,940 - app_logger - INFO - ================================================================================
+2025-12-05 17:07:52,940 - app_logger - INFO - ================================================================================
+2025-12-05 17:07:56,920 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "d4ea350a-fe58-43f1-a0c1-01a736604484",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "103"
+}
+Query: {}
+Body: {
+  "email": "mazen.ahmed6002@gmail.com",
+  "otp": "204377",
+  "new_password": "***"
+}
+2025-12-05 17:07:57,388 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/reset-password Status: 400 Time: 467.97ms Response: {
+  "detail": "No OTP found for this email"
+}
+2025-12-05 17:07:57,389 - app_logger - INFO - ================================================================================
+2025-12-05 17:07:57,389 - app_logger - INFO - ================================================================================
+2025-12-05 17:42:08,868 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "056d969f-e959-4eef-b5ed-757c89ea8c50",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "129"
+}
+Query: {}
+Body: {
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "password": "***",
+  "phone_number": "201501600118"
+}
+2025-12-05 17:42:09,125 - app_logger - ERROR - Request error: (psycopg2.OperationalError) SSL connection has been closed unexpectedly
+
+[SQL: SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.password AS users_password, users.phone_number AS users_phone_number, users.role_id AS users_role_id, users.is_verified AS users_is_verified, users.img AS users_img, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s]
+[parameters: {'email_1': 'salmaadel2206@gmail.com', 'param_1': 1}]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-05 17:42:09,125 - app_logger - INFO - ================================================================================
+2025-12-05 17:42:40,089 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "735579ac-520d-4399-b54a-14290fb13694",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "129"
+}
+Query: {}
+Body: {
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "password": "***",
+  "phone_number": "201501600118"
+}
+2025-12-05 17:42:41,471 - app_logger - ERROR - Request error: send_email() got an unexpected keyword argument 'content_type'
+2025-12-05 17:42:41,471 - app_logger - INFO - ================================================================================
+2025-12-05 17:43:02,686 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "2269fcca-379c-40f2-b80f-13b80134e549",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "129"
+}
+Query: {}
+Body: {
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "password": "***",
+  "phone_number": "201501600118"
+}
+2025-12-05 17:43:03,169 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 400 Time: 482.46ms Response: {
+  "detail": "Email already registered"
+}
+2025-12-05 17:43:03,169 - app_logger - INFO - ================================================================================
+2025-12-05 17:43:03,169 - app_logger - INFO - ================================================================================
+2025-12-05 17:43:16,240 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/admin
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "1e8a8d80-6fb6-448c-93a8-c0e8ff2d3368",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 17:43:17,001 - app_logger - INFO - Completed request: GET http://localhost:8000/users/admin Status: 200 Time: 760.49ms Response: [{'id': 3, 'name': 'm4zix', 'email': 'mazen.ahmed3186@gmail.com', 'phone_number': '201501600118', 'role_id': 2, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:28:34.042229Z', 'updated_at': '2025-12-05T13:28:34.042229Z'}, {'id': 4, 'name': 'Admin2', 'email': 'aedmdn@example.com', 'phone_number': '201234567890', 'role_id': 2, 'is_verified': True, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:33:06.034511Z', 'updated_at': '2025-12-05T13:33:06.034511Z'}, {'id': 2, 'name': 'm4zix', 'email': 'mazen.ahmed6002@gmail.com', 'phone_number': '201501600118', 'role_id': 1, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 1, 'role': 'admin'}, 'created_at': '2025-12-04T21:14...(truncated)
+2025-12-05 17:43:17,001 - app_logger - INFO - ================================================================================
+2025-12-05 17:43:17,001 - app_logger - INFO - ================================================================================
+2025-12-05 17:50:42,723 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/profile
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "446c93c5-6efd-4131-9077-0affa7970fc8",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 17:50:42,724 - app_logger - ERROR - Request error: (psycopg2.OperationalError) SSL connection has been closed unexpectedly
+
+[SQL: SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.password AS users_password, users.phone_number AS users_phone_number, users.role_id AS users_role_id, users.is_verified AS users_is_verified, users.img AS users_img, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.id = %(id_1)s 
+ LIMIT %(param_1)s]
+[parameters: {'id_1': 2, 'param_1': 1}]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-05 17:50:42,725 - app_logger - INFO - ================================================================================
+2025-12-05 17:50:51,077 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/profile
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "d735843f-1a6a-4cfe-9536-3459f7943295",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 17:50:53,261 - app_logger - INFO - Completed request: GET http://localhost:8000/users/profile Status: 200 Time: 2184.04ms Response: {
+  "id": 2,
+  "name": "m4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 1,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 1,
+    "role": "admin"
+  },
+  "created_at": "2025-12-04T21:14:49.172755Z",
+  "updated_at": "2025-12-05T15:07:34.907758Z"
+}
+2025-12-05 17:50:53,261 - app_logger - INFO - ================================================================================
+2025-12-05 17:50:53,261 - app_logger - INFO - ================================================================================
+2025-12-05 17:51:30,016 - app_logger - INFO - Incoming request: PUT http://localhost:8000/users/1
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "36b582cb-6e39-44ac-84df-079577c4903c",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "202"
+}
+Query: {}
+Body: {
+    "name": "m4zix",
+    "email": "mazen.ahmed6002@gmail.com",
+    "phone_number": "201501600118",
+    "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+}
+2025-12-05 17:51:30,020 - app_logger - INFO - Completed request: PUT http://localhost:8000/users/1 Status: 422 Time: 4.02ms Response: {
+  "detail": [
+    {
+      "type": "json_invalid",
+      "loc": [
+        "body",
+        199
+      ],
+      "msg": "JSON decode error",
+      "input": {},
+      "ctx": {
+        "error": "Illegal trailing comma before end of object"
+      }
+    }
+  ]
+}
+2025-12-05 17:51:30,021 - app_logger - INFO - ================================================================================
+2025-12-05 17:51:30,021 - app_logger - INFO - ================================================================================
+2025-12-05 17:51:38,257 - app_logger - INFO - Incoming request: PUT http://localhost:8000/users/1
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "3715469d-6110-4885-a29d-be2d0ff712ca",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "201"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "phone_number": "201501600118",
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png"
+}
+2025-12-05 17:51:38,258 - app_logger - INFO - Completed request: PUT http://localhost:8000/users/1 Status: 401 Time: 1.55ms Response: {
+  "detail": "Not authenticated"
+}
+2025-12-05 17:51:38,258 - app_logger - INFO - ================================================================================
+2025-12-05 17:51:38,258 - app_logger - INFO - ================================================================================
+2025-12-05 17:51:48,735 - app_logger - INFO - Incoming request: PUT http://localhost:8000/users/1
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "c16193b8-f77a-463f-87a0-da18e5f81f88",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "201"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "phone_number": "201501600118",
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png"
+}
+2025-12-05 17:51:49,358 - app_logger - INFO - Completed request: PUT http://localhost:8000/users/1 Status: 404 Time: 622.51ms Response: {
+  "detail": "This user doesn't exist"
+}
+2025-12-05 17:51:49,358 - app_logger - INFO - ================================================================================
+2025-12-05 17:51:49,358 - app_logger - INFO - ================================================================================
+2025-12-05 17:51:59,933 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/admin
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "eac10218-be2d-4840-88e5-9ad39dbe68af",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 17:52:00,708 - app_logger - INFO - Completed request: GET http://localhost:8000/users/admin Status: 200 Time: 774.35ms Response: [{'id': 3, 'name': 'm4zix', 'email': 'mazen.ahmed3186@gmail.com', 'phone_number': '201501600118', 'role_id': 2, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:28:34.042229Z', 'updated_at': '2025-12-05T13:28:34.042229Z'}, {'id': 4, 'name': 'Admin2', 'email': 'aedmdn@example.com', 'phone_number': '201234567890', 'role_id': 2, 'is_verified': True, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:33:06.034511Z', 'updated_at': '2025-12-05T13:33:06.034511Z'}, {'id': 2, 'name': 'm4zix', 'email': 'mazen.ahmed6002@gmail.com', 'phone_number': '201501600118', 'role_id': 1, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 1, 'role': 'admin'}, 'created_at': '2025-12-04T21:14...(truncated)
+2025-12-05 17:52:00,708 - app_logger - INFO - ================================================================================
+2025-12-05 17:52:00,708 - app_logger - INFO - ================================================================================
+2025-12-05 17:52:16,829 - app_logger - INFO - Incoming request: PUT http://localhost:8000/users/2
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "13b9af1b-7c7d-4669-bb09-c8066c342485",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "201"
+}
+Query: {}
+Body: {
+  "name": "m4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "phone_number": "201501600118",
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png"
+}
+2025-12-05 17:52:18,079 - app_logger - INFO - Completed request: PUT http://localhost:8000/users/2 Status: 200 Time: 1249.26ms Response: {
+  "id": 2,
+  "name": "m4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 1,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 1,
+    "role": "admin"
+  },
+  "created_at": "2025-12-04T21:14:49.172755Z",
+  "updated_at": "2025-12-05T15:52:16.911101Z"
+}
+2025-12-05 17:52:18,079 - app_logger - INFO - ================================================================================
+2025-12-05 17:52:18,079 - app_logger - INFO - ================================================================================
+2025-12-05 17:52:44,826 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/5
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "5c3985a2-71cb-4769-9bdd-105b4aa1cab1",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 17:52:44,829 - app_logger - INFO - Completed request: GET http://localhost:8000/users/5 Status: 405 Time: 2.76ms Response: {
+  "detail": "Method Not Allowed"
+}
+2025-12-05 17:52:44,829 - app_logger - INFO - ================================================================================
+2025-12-05 17:52:44,829 - app_logger - INFO - ================================================================================
+2025-12-05 17:52:54,116 - app_logger - INFO - Incoming request: DELETE http://localhost:8000/users/5
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "f5c578cf-118d-49b1-acc0-d29670a12cc1",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 17:52:54,116 - app_logger - INFO - Completed request: DELETE http://localhost:8000/users/5 Status: 405 Time: 0.56ms Response: {
+  "detail": "Method Not Allowed"
+}
+2025-12-05 17:52:54,117 - app_logger - INFO - ================================================================================
+2025-12-05 17:52:54,117 - app_logger - INFO - ================================================================================
+2025-12-05 17:53:10,504 - app_logger - INFO - Incoming request: DELETE http://localhost:8000/users/admin/5
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "c7aaa416-df5d-4dfd-ae13-6dcd5d2d9b27",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 17:53:11,427 - app_logger - INFO - Completed request: DELETE http://localhost:8000/users/admin/5 Status: 204 Time: 922.23ms Response: {}
+2025-12-05 17:53:11,427 - app_logger - INFO - ================================================================================
+2025-12-05 17:53:11,427 - app_logger - INFO - ================================================================================
+2025-12-05 17:53:16,360 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/admin
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "f3718cc5-471b-46e9-865d-c27a39696313",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 17:53:17,120 - app_logger - INFO - Completed request: GET http://localhost:8000/users/admin Status: 200 Time: 759.70ms Response: [{'id': 3, 'name': 'm4zix', 'email': 'mazen.ahmed3186@gmail.com', 'phone_number': '201501600118', 'role_id': 2, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:28:34.042229Z', 'updated_at': '2025-12-05T13:28:34.042229Z'}, {'id': 4, 'name': 'Admin2', 'email': 'aedmdn@example.com', 'phone_number': '201234567890', 'role_id': 2, 'is_verified': True, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:33:06.034511Z', 'updated_at': '2025-12-05T13:33:06.034511Z'}, {'id': 2, 'name': 'm4zix', 'email': 'mazen.ahmed6002@gmail.com', 'phone_number': '201501600118', 'role_id': 1, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 1, 'role': 'admin'}, 'created_at': '2025-12-04T21:14...(truncated)
+2025-12-05 17:53:17,120 - app_logger - INFO - ================================================================================
+2025-12-05 17:53:17,120 - app_logger - INFO - ================================================================================
+2025-12-05 17:53:55,251 - app_logger - INFO - Incoming request: PUT http://localhost:8000/users/2
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "f37ec389-1b16-4150-8ada-9dc119d842d7",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "23"
+}
+Query: {}
+Body: {
+  "name": "M4zix"
+}
+2025-12-05 17:53:56,469 - app_logger - INFO - Completed request: PUT http://localhost:8000/users/2 Status: 200 Time: 1217.71ms Response: {
+  "id": 2,
+  "name": "M4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 1,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 1,
+    "role": "admin"
+  },
+  "created_at": "2025-12-04T21:14:49.172755Z",
+  "updated_at": "2025-12-05T15:53:55.334806Z"
+}
+2025-12-05 17:53:56,469 - app_logger - INFO - ================================================================================
+2025-12-05 17:53:56,469 - app_logger - INFO - ================================================================================
+2025-12-05 17:54:14,401 - app_logger - INFO - Incoming request: PUT http://localhost:8000/users/2
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "dc5cd744-75bd-46b7-a273-3bebf8c805f3",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "59"
+}
+Query: {}
+Body: {
+  "name": "M4zix",
+  "password": "***"
+}
+2025-12-05 17:54:15,620 - app_logger - INFO - Completed request: PUT http://localhost:8000/users/2 Status: 200 Time: 1219.27ms Response: {
+  "id": 2,
+  "name": "M4zix",
+  "email": "mazen.ahmed6002@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 1,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 1,
+    "role": "admin"
+  },
+  "created_at": "2025-12-04T21:14:49.172755Z",
+  "updated_at": "2025-12-05T15:54:14.481932Z"
+}
+2025-12-05 17:54:15,620 - app_logger - INFO - ================================================================================
+2025-12-05 17:54:15,621 - app_logger - INFO - ================================================================================
+2025-12-05 17:54:21,934 - app_logger - INFO - Incoming request: GET http://localhost:8000/users/admin
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "be685e0f-3a68-4b94-8e1c-7baeadac7341",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 17:54:22,701 - app_logger - INFO - Completed request: GET http://localhost:8000/users/admin Status: 200 Time: 767.31ms Response: [{'id': 3, 'name': 'm4zix', 'email': 'mazen.ahmed3186@gmail.com', 'phone_number': '201501600118', 'role_id': 2, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:28:34.042229Z', 'updated_at': '2025-12-05T13:28:34.042229Z'}, {'id': 4, 'name': 'Admin2', 'email': 'aedmdn@example.com', 'phone_number': '201234567890', 'role_id': 2, 'is_verified': True, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 2, 'role': 'user'}, 'created_at': '2025-12-05T13:33:06.034511Z', 'updated_at': '2025-12-05T13:33:06.034511Z'}, {'id': 2, 'name': 'M4zix', 'email': 'mazen.ahmed6002@gmail.com', 'phone_number': '201501600118', 'role_id': 1, 'is_verified': False, 'img': 'https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png', 'role': {'id': 1, 'role': 'admin'}, 'created_at': '2025-12-04T21:14...(truncated)
+2025-12-05 17:54:22,701 - app_logger - INFO - ================================================================================
+2025-12-05 17:54:22,701 - app_logger - INFO - ================================================================================
+2025-12-05 17:55:35,758 - app_logger - INFO - Incoming request: PUT http://localhost:8000/users/admin/4
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "9e2448f5-18d7-4f03-b285-aa404009b499",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "166"
+}
+Query: {}
+Body: {
+  "name": "Admin2",
+  "email": "aedmdn@example.com",
+  "password": "***",
+  "phone_number": "201234567890",
+  "role": "user",
+  "is_verified": true,
+  "img": ""
+}
+2025-12-05 17:55:37,128 - app_logger - INFO - Completed request: PUT http://localhost:8000/users/admin/4 Status: 200 Time: 1370.13ms Response: {
+  "id": 4,
+  "name": "Admin2",
+  "email": "aedmdn@example.com",
+  "phone_number": "201234567890",
+  "role_id": 2,
+  "is_verified": true,
+  "img": "",
+  "role": {
+    "id": 2,
+    "role": "user"
+  },
+  "created_at": "2025-12-05T13:33:06.034511Z",
+  "updated_at": "2025-12-05T15:55:35.839825Z"
+}
+2025-12-05 17:55:37,128 - app_logger - INFO - ================================================================================
+2025-12-05 17:55:37,128 - app_logger - INFO - ================================================================================
+2025-12-05 17:55:59,896 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "6d6635ec-d381-4dbc-9c24-9fac99efc184",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "129"
+}
+Query: {}
+Body: {
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "password": "***",
+  "phone_number": "201501600118"
+}
+2025-12-05 17:56:02,516 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 201 Time: 2620.20ms Response: {
+  "id": 6,
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 2,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 2,
+    "role": "user"
+  },
+  "created_at": "2025-12-05T15:55:59.976793Z",
+  "updated_at": "2025-12-05T15:55:59.976793Z"
+}
+2025-12-05 17:56:02,517 - app_logger - INFO - ================================================================================
+2025-12-05 17:56:02,517 - app_logger - INFO - ================================================================================
+2025-12-05 18:02:06,123 - app_logger - INFO - Incoming request: DELETE http://localhost:8000/users/admin/6
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "fb3494a0-8cb6-435c-ab5b-419cd1a30508",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 18:02:07,081 - app_logger - INFO - Completed request: DELETE http://localhost:8000/users/admin/6 Status: 204 Time: 957.82ms Response: {}
+2025-12-05 18:02:07,081 - app_logger - INFO - ================================================================================
+2025-12-05 18:02:07,081 - app_logger - INFO - ================================================================================
+2025-12-05 18:02:09,829 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "184ae9f5-a2a1-49b1-8e62-d862c94a43bc",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "129"
+}
+Query: {}
+Body: {
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "password": "***",
+  "phone_number": "201501600118"
+}
+2025-12-05 18:02:12,841 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 201 Time: 3011.46ms Response: {
+  "id": 7,
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 2,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 2,
+    "role": "user"
+  },
+  "created_at": "2025-12-05T16:02:09.917706Z",
+  "updated_at": "2025-12-05T16:02:09.917706Z"
+}
+2025-12-05 18:02:12,841 - app_logger - INFO - ================================================================================
+2025-12-05 18:02:12,841 - app_logger - INFO - ================================================================================
+2025-12-05 18:11:31,386 - app_logger - INFO - Incoming request: DELETE http://localhost:8000/users/admin/7
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "b4632069-dbf0-40b7-a619-5ab34040b6b6",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 18:11:32,336 - app_logger - INFO - Completed request: DELETE http://localhost:8000/users/admin/7 Status: 204 Time: 950.00ms Response: {}
+2025-12-05 18:11:32,337 - app_logger - INFO - ================================================================================
+2025-12-05 18:11:32,337 - app_logger - INFO - ================================================================================
+2025-12-05 18:11:35,316 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "e3fc9f8d-9c32-4e2e-a9b8-f2823c74a305",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "129"
+}
+Query: {}
+Body: {
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "password": "***",
+  "phone_number": "201501600118"
+}
+2025-12-05 18:11:37,805 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 201 Time: 2488.63ms Response: {
+  "id": 8,
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 2,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 2,
+    "role": "user"
+  },
+  "created_at": "2025-12-05T16:11:35.401232Z",
+  "updated_at": "2025-12-05T16:11:35.401232Z"
+}
+2025-12-05 18:11:37,805 - app_logger - INFO - ================================================================================
+2025-12-05 18:11:37,805 - app_logger - INFO - ================================================================================
+2025-12-05 18:28:02,469 - app_logger - INFO - Incoming request: DELETE http://localhost:8000/users/admin/8
+Headers: {
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "dd0fcb1c-0db9-4db6-bd99-6cfdd2e01ef9",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive"
+}
+Query: {}
+Body: {}
+2025-12-05 18:28:03,420 - app_logger - INFO - Completed request: DELETE http://localhost:8000/users/admin/8 Status: 204 Time: 951.38ms Response: {}
+2025-12-05 18:28:03,420 - app_logger - INFO - ================================================================================
+2025-12-05 18:28:03,420 - app_logger - INFO - ================================================================================
+2025-12-05 18:28:07,675 - app_logger - INFO - Incoming request: POST http://localhost:8000/users/
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "1eed3a96-34c7-477d-bbcc-1a1bde0de8b5",
+  "host": "localhost:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "129"
+}
+Query: {}
+Body: {
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "password": "***",
+  "phone_number": "201501600118"
+}
+2025-12-05 18:28:10,515 - app_logger - INFO - Completed request: POST http://localhost:8000/users/ Status: 201 Time: 2840.64ms Response: {
+  "id": 9,
+  "name": "Saloma",
+  "email": "salmaadel2206@gmail.com",
+  "phone_number": "201501600118",
+  "role_id": 2,
+  "is_verified": false,
+  "img": "https://icons.veryicon.com/png/o/miscellaneous/common-area-icons/default-avatar-1.png",
+  "role": {
+    "id": 2,
+    "role": "user"
+  },
+  "created_at": "2025-12-05T16:28:07.751503Z",
+  "updated_at": "2025-12-05T16:28:07.751503Z"
+}
+2025-12-05 18:28:10,515 - app_logger - INFO - ================================================================================
+2025-12-05 18:28:10,515 - app_logger - INFO - ================================================================================
+2025-12-05 18:29:55,632 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "abab6772-18e0-411e-afd9-30071c05e88b",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {
+  "email": "mazen.ahmed6002@gmail.com"
+}
+2025-12-05 18:29:58,060 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/password/request-otp Status: 200 Time: 2428.56ms Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-05 18:29:58,060 - app_logger - INFO - ================================================================================
+2025-12-05 18:29:58,060 - app_logger - INFO - ================================================================================

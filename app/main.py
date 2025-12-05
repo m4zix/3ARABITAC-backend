@@ -1,37 +1,32 @@
-import database
-import models
-from routers import auth, car, reservation, user, roles
-from fastapi.middleware.cors import CORSMiddleware
-import logging_setup
-
-models.Base.metadata.create_all(bind=database.engine)
-
-app = logging_setup.app
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+from fastapi import FastAPI
+from app.core.logging_setup import setup_logging
+from app.middlewares.cors import setup_cors
+from app.events.startup import setup_startup_events
+from app.api.v1 import auth, user, car, reservation, roles, m4zix, password_otp
 
 
-@app.get("/")
-def root():
-    return {
-        "Author": "Mazen Ahmed Haroon",
-        "Nickname": "M4ZiX",
-        "Links": {
-            "Website": "https://m4zix.github.io/",
-            "LinkedIn": "https://www.linkedin.com/in/mazenahmedharoon/",
-            "Email": "mazen.ahmed.haroon@gmail.com",
-        },
-    }
+def create_app() -> FastAPI:
+    app = FastAPI(title="3ARABITAC API")
+
+    # Logging
+    setup_logging(app)
+
+    # Middlewares
+    setup_cors(app)
+
+    # Events (startup)
+    setup_startup_events(app)
+
+    # Routers
+    app.include_router(m4zix.router)
+    app.include_router(auth.router)
+    app.include_router(user.router)
+    app.include_router(password_otp.router)
+    app.include_router(car.router)
+    app.include_router(reservation.router)
+    app.include_router(roles.router)
+
+    return app
 
 
-app.include_router(auth.router)
-app.include_router(user.router)
-app.include_router(car.router)
-app.include_router(reservation.router)
-app.include_router(roles.router)
+app = create_app()
