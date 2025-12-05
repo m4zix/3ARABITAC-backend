@@ -1,21 +1,36 @@
-import smtplib
+import base64
+import pickle
 from email.mime.text import MIMEText
-from email.mime.multipart import MIMEMultipart
+from googleapiclient.discovery import build
+from google.oauth2.credentials import Credentials
 from app.core.config import settings
+
+SCOPES = ["https://www.googleapis.com/auth/gmail.send"]
+
+
+def get_gmail_service():
+    # Load OAuth2 credentials from token.pickle
+    with open("token.pickle", "rb") as token_file:
+        creds = pickle.load(token_file)
+
+    service = build("gmail", "v1", credentials=creds)
+    return service
 
 
 def send_email(to_email: str, subject: str, message: str):
-    sender_email = settings.sender_email
-    sender_password = settings.sender_password
+    service = get_gmail_service()
 
-    msg = MIMEMultipart("alternative")
-    msg["Subject"] = subject
-    msg["From"] = sender_email
-    msg["To"] = to_email
+    # Create MIME message
+    mime_message = MIMEText(message, "html", "utf-8")
+    mime_message["to"] = to_email
+    mime_message["from"] = settings.sender_email
+    mime_message["subject"] = subject
 
-    part = MIMEText(message, "html", "utf-8")
-    msg.attach(part)
+    # Encode message for Gmail API
+    raw = base64.urlsafe_b64encode(mime_message.as_bytes()).decode()
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
-        server.login(sender_email, sender_password)
-        server.sendmail(sender_email, to_email, msg.as_string())
+    try:
+        service.users().messages().send(userId="me", body={"raw": raw}).execute()
+        print(f"Email sent to {to_email}")
+    except Exception as e:
+        print("Failed to send email:", e)

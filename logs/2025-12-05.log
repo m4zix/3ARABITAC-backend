@@ -2757,3 +2757,53 @@ Body: username=mazen.ahmed6002%40gmail.com&password=123456789
 }
 2025-12-05 20:54:01,212 - app_logger - INFO - ================================================================================
 2025-12-05 20:54:01,212 - app_logger - INFO - ================================================================================
+2025-12-05 22:20:21,214 - app_logger - INFO - Incoming: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "bfdec291-378f-4a4b-8aa8-32362220d223",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com'}
+2025-12-05 22:20:24,175 - app_logger - INFO - Completed POST http://127.0.0.1:8000/password/request-otp Status: 200 Time: 2960.73ms
+Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-05 22:20:24,175 - app_logger - INFO - ================================================================================
+2025-12-05 22:53:05,748 - app_logger - INFO - Incoming: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "bf4b0c62-e69b-4833-9f51-48397865148a",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com'}
+2025-12-05 22:53:06,822 - app_logger - ERROR - Request error: [Errno 2] No such file or directory: '../../token.pickle'
+2025-12-05 22:53:27,879 - app_logger - INFO - Incoming: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "18115221-2adc-44e7-aeb4-9b069ab4f1bf",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com'}
+2025-12-05 22:53:29,575 - app_logger - INFO - Completed POST http://127.0.0.1:8000/password/request-otp Status: 200 Time: 1696.67ms
+Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-05 22:53:29,575 - app_logger - INFO - ================================================================================
