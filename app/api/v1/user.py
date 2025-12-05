@@ -45,6 +45,7 @@ def create_user(
 @router.post("/admin", status_code=status.HTTP_201_CREATED, response_model=UserOut)
 def admin_create_user(
     user: AdminCreateUser,
+    background_tasks: BackgroundTasks,
     db: Session = Depends(get_db),
     current_user=Depends(roles.require_role("admin")),
 ):
@@ -66,10 +67,12 @@ def admin_create_user(
     db.commit()
     db.refresh(new_user)
 
-    send_welcome_email(
-        to_email=new_user.email,
-        user_name=new_user.name,
-        send_email=send_email,
+    background_tasks.add_task(
+        send_welcome_email(
+            to_email=new_user.email,
+            user_name=new_user.name,
+            send_email=send_email,
+        )
     )
 
     return new_user
