@@ -1,5 +1,5 @@
 from typing import List
-from fastapi import Response, status, HTTPException, Depends, APIRouter
+from fastapi import Response, status, HTTPException, Depends, APIRouter, BackgroundTasks
 from app.core.email_service import send_email
 from app.models.user import User
 from app.models.role import Role
@@ -20,7 +20,9 @@ router = APIRouter(prefix="/users", tags=["Users"])
 
 
 @router.post("/", status_code=status.HTTP_201_CREATED, response_model=UserOut)
-def create_user(user: UserCreate, db: Session = Depends(get_db)):
+def create_user(
+    user: UserCreate, background_tasks: BackgroundTasks, db: Session = Depends(get_db)
+):
     existing_user = db.query(User).filter(User.email == user.email).first()
     if existing_user:
         raise HTTPException(status_code=400, detail="Email already registered")
@@ -30,7 +32,8 @@ def create_user(user: UserCreate, db: Session = Depends(get_db)):
     db.commit()
     db.refresh(new_user)
 
-    send_welcome_email(
+    background_tasks.add_task(
+        send_welcome_email,
         to_email=new_user.email,
         user_name=new_user.name,
         send_email=send_email,
