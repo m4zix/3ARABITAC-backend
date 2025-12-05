@@ -1,73 +1,73 @@
-from fastapi import FastAPI, Request, Response
-import time
+from fastapi import Request
+from starlette.middleware.base import BaseHTTPMiddleware
 import json
+import time
 from .logger import logger, sanitize, truncate
 
 
-def setup_logging(app: FastAPI):
-    @app.middleware("http")
-    async def log_requests(request: Request, call_next):
-        start_time = time.time()
+class LoggingMiddleware(BaseHTTPMiddleware):
+    async def dispatch(self, request: Request, call_next):
+        start = time.time()
 
-        # Request body
+        # --- Read request body safely ---
+        body_bytes = await request.body()
         try:
-            body_bytes = await request.body()
             body = json.loads(body_bytes.decode("utf-8")) if body_bytes else {}
-        except Exception:
+        except:
             body = body_bytes.decode("utf-8") if body_bytes else ""
 
-        body_sanitized = sanitize(body) if isinstance(body, dict) else body
-        query_sanitized = sanitize(dict(request.query_params))
-        headers_sanitized = sanitize(dict(request.headers))
+        # Sanitize
+        sanitized_body = sanitize(body) if isinstance(body, dict) else body
+        sanitized_headers = sanitize(dict(request.headers))
+        sanitized_query = sanitize(dict(request.query_params))
 
         logger.info(
-            f"Incoming request: {request.method} {request.url}\n"
-            f"Headers: {json.dumps(headers_sanitized, indent=2)}\n"
-            f"Query: {json.dumps(query_sanitized, indent=2)}\n"
-            f"Body: {json.dumps(body_sanitized, indent=2) if isinstance(body_sanitized, dict) else body_sanitized}"
+            f"Incoming: {request.method} {request.url}\n"
+            f"Headers: {json.dumps(sanitized_headers, indent=2)}\n"
+            f"Query: {json.dumps(sanitized_query, indent=2)}\n"
+            f"Body: {sanitized_body}"
         )
 
-        try:
-            response = await call_next(request)
-        except Exception as e:
-            logger.error(f"Request error: {e}")
-            logger.info("=" * 80)
-            raise e
+        # IMPORTANT: reset request body
+        async def receive():
+            return {"type": "http.request", "body": body_bytes}
 
-        process_time = (time.time() - start_time) * 1000
+        request._receive = receive
 
-        # Read response body safely
+        # --- Call route handler ---
+        response = await call_next(request)
+
+        # --- Read response body ---
         resp_body = b""
         async for chunk in response.body_iterator:
             resp_body += chunk
 
-        response = Response(
-            content=resp_body,
-            status_code=response.status_code,
-            headers=dict(response.headers),
-            media_type=response.media_type,
-        )
+        # Reconstruct response
+        response.body_iterator = iter([resp_body])
 
+        # Parse response
         try:
-            resp_data = json.loads(resp_body.decode("utf-8")) if resp_body else {}
-        except Exception:
-            resp_data = resp_body.decode("utf-8") if resp_body else ""
+            res_data = json.loads(resp_body.decode("utf-8")) if resp_body else {}
+        except:
+            res_data = resp_body.decode("utf-8") if resp_body else ""
 
-        resp_sanitized = (
-            sanitize(resp_data) if isinstance(resp_data, dict) else resp_data
+        sanitized_resp = (
+            sanitize(res_data) if isinstance(res_data, dict) else res_data
         )
         resp_str = truncate(
-            json.dumps(resp_sanitized, indent=2)
-            if isinstance(resp_sanitized, dict)
-            else str(resp_sanitized)
+            json.dumps(sanitized_resp, indent=2)
+            if isinstance(sanitized_resp, dict)
+            else str(sanitized_resp)
         )
+
+        duration = (time.time() - start) * 1000
 
         logger.info(
-            f"Completed request: {request.method} {request.url} "
-            f"Status: {response.status_code} Time: {process_time:.2f}ms "
+            f"Completed {request.method} {request.url} "
+            f"Status: {response.status_code} "
+            f"Time: {duration:.2f}ms\n"
             f"Response: {resp_str}"
         )
+        logger.info("=" * 80)
 
-        logger.info("=" * 80)
-        logger.info("=" * 80)
         return response

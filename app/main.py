@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.core.logging_setup import setup_logging
+from app.core.logging_setup import LoggingMiddleware
 from app.middlewares.cors import setup_cors
 from app.events.startup import setup_startup_events
 from app.api.v1 import auth, user, car, reservation, roles, m4zix, password_otp
@@ -9,7 +9,7 @@ def create_app() -> FastAPI:
     app = FastAPI(title="3ARABITAC API")
 
     # Logging
-    setup_logging(app)
+    app.add_middleware(LoggingMiddleware)
 
     # Middlewares
     setup_cors(app)

@@ -2708,3 +2708,52 @@ Body: {
 }
 2025-12-05 18:29:58,060 - app_logger - INFO - ================================================================================
 2025-12-05 18:29:58,060 - app_logger - INFO - ================================================================================
+2025-12-05 20:44:29,812 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/login
+Headers: {
+  "content-type": "application/x-www-form-urlencoded",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "52aafa72-0557-40c5-9254-38e9ab96a0fe",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "55"
+}
+Query: {}
+Body: username=mazen.ahmed6002%40gmail.com&password=123456789
+2025-12-05 20:44:30,311 - app_logger - ERROR - Request error: hash could not be identified
+2025-12-05 20:44:30,311 - app_logger - INFO - ================================================================================
+2025-12-05 20:46:56,430 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/login
+Headers: {
+  "content-type": "application/x-www-form-urlencoded",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "d74114c4-d82e-429a-a6f4-acce7f1c7c42",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "55"
+}
+Query: {}
+Body: username=mazen.ahmed6002%40gmail.com&password=123456789
+2025-12-05 20:46:57,003 - app_logger - ERROR - Request error: hash could not be identified
+2025-12-05 20:46:57,004 - app_logger - INFO - ================================================================================
+2025-12-05 20:54:00,480 - app_logger - INFO - Incoming request: POST http://127.0.0.1:8000/login
+Headers: {
+  "content-type": "application/x-www-form-urlencoded",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "157fba16-df77-48c3-8696-25c0be768770",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "55"
+}
+Query: {}
+Body: username=mazen.ahmed6002%40gmail.com&password=123456789
+2025-12-05 20:54:01,212 - app_logger - INFO - Completed request: POST http://127.0.0.1:8000/login Status: 200 Time: 734.91ms Response: {
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTMsInJvbGUiOiJ1c2VyIiwiZXhwIjoxNzY1NTY1NjQxfQ.o1zNKyVWC4Is_OA6khcCbNBZ-1Dl4blmI6pNLvqdOew",
+  "token_type": "bearer"
+}
+2025-12-05 20:54:01,212 - app_logger - INFO - ================================================================================
+2025-12-05 20:54:01,212 - app_logger - INFO - ================================================================================
