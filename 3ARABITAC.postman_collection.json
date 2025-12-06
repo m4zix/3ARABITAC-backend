@@ -83,12 +83,10 @@
 							}
 						],
 						"url": {
-							"raw": "http://localhost:8000/users/profile",
-							"protocol": "http",
+							"raw": "{{URL}}/users/profile",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"users",
 								"profile"
@@ -109,18 +107,86 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"name\": \"\",\n  \"email\": \"\",\n  \"password\": \"\",\n  \"phone_number\": \"\"\n}"
+							"raw": "{\n  \"name\": \"\",\n  \"email\": \"\",\n  \"password\": \"123456789\",\n  \"phone_number\": \"201501600118\"\n}"
 						},
 						"url": {
-							"raw": "http://localhost:8000/users/",
-							"protocol": "http",
+							"raw": "{{URL}}/users/",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"users",
 								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update User",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{JWT}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"\",\n    \"password\": \"\"\n}"
+						},
+						"url": {
+							"raw": "{{URL}}/users/2",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"users",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Admin Get All Users",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{JWT}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{token}}"
+							}
+						],
+						"url": {
+							"raw": "{{URL}}/users/admin",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"users",
+								"admin"
 							]
 						}
 					},
@@ -155,12 +221,10 @@
 							"raw": "{\n  \"name\": \"Admin2\",\n  \"email\": \"aedmdn@example.com\",\n  \"password\": \"123456\",\n  \"phone_number\": \"201234567890\",\n  \"role\": \"user\",\n  \"is_verified\": true\n}"
 						},
 						"url": {
-							"raw": "http://localhost:8000/users/admin",
-							"protocol": "http",
+							"raw": "{{URL}}/users/admin",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"users",
 								"admin"
@@ -170,7 +234,7 @@
 					"response": []
 				},
 				{
-					"name": "Admin Get All Users",
+					"name": "Admin Update User",
 					"request": {
 						"auth": {
 							"type": "bearer",
@@ -182,7 +246,49 @@
 								}
 							]
 						},
-						"method": "GET",
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Admin2\",\n  \"email\": \"aedmdn@example.com\",\n  \"password\": \"123456\",\n  \"phone_number\": \"201234567890\",\n  \"role\": \"user\",\n  \"is_verified\": true,\n  \"img\":\"\"\n}"
+						},
+						"url": {
+							"raw": "{{URL}}/users/admin/4",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"users",
+								"admin",
+								"4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Admin Delete User",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{JWT}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
 						"header": [
 							{
 								"key": "Authorization",
@@ -190,15 +296,14 @@
 							}
 						],
 						"url": {
-							"raw": "http://localhost:8000/users/admin",
-							"protocol": "http",
+							"raw": "{{URL}}/users/admin/17",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"users",
-								"admin"
+								"admin",
+								"17"
 							]
 						}
 					},
@@ -230,12 +335,10 @@
 							}
 						],
 						"url": {
-							"raw": "http://localhost:8000/roles",
-							"protocol": "http",
+							"raw": "{{URL}}/roles",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"roles"
 							]
@@ -272,12 +375,10 @@
 							"raw": "{ \"role\": \"Manager\" }"
 						},
 						"url": {
-							"raw": "http://localhost:8000/roles",
-							"protocol": "http",
+							"raw": "{{URL}}/roles",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"roles"
 							]
@@ -314,12 +415,10 @@
 							"raw": "{\n    \"role\":\"manager\"\n}"
 						},
 						"url": {
-							"raw": "http://localhost:8000/roles/3",
-							"protocol": "http",
+							"raw": "{{URL}}/roles/3",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"roles",
 								"3"
@@ -353,12 +452,10 @@
 							}
 						],
 						"url": {
-							"raw": "http://localhost:8000/roles/4",
-							"protocol": "http",
+							"raw": "{{URL}}/roles/4",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"roles",
 								"4"
@@ -388,12 +485,10 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8000/cars",
-							"protocol": "http",
+							"raw": "{{URL}}/cars",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"cars"
 							],
@@ -447,12 +542,10 @@
 							"raw": "{\n  \"brand\": \"Toyota\",\n  \"model\": \"Corolla\",\n  \"year\": 2023,\n  \"status\": \"A\",\n  \"price\": 25000,\n  \"fuel\": \"Gasoline\",\n  \"engine\": \"1.8L\",\n  \"transmission\": \"Automatic\",\n  \"body\": \"Sedan\",\n  \"description\": \"A reliable and fuel-efficient car perfect for daily use.\",\n  \"brand_logo\": \"https://example.com/logos/toyota.png\",\n  \"is_available\": true,\n  \"images\": [\n    {\n      \"img_url\": \"https://example.com/images/car1.jpg\"\n    },\n    {\n      \"img_url\": \"https://example.com/images/car2.jpg\"\n    },\n    {\n      \"img_url\": \"https://example.com/images/car3.jpg\"\n    },\n    {\n      \"img_url\": \"https://example.com/images/car1.jpg\"\n    }\n  ]\n}\n"
 						},
 						"url": {
-							"raw": "http://localhost:8000/cars/",
-							"protocol": "http",
+							"raw": "{{URL}}/cars/",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"cars",
 								""
@@ -490,12 +583,10 @@
 							"raw": "{\n  \"brand\": \"Toyota\",\n  \"model\": \"Corolla\",\n  \"year\": 2022,\n  \"status\": \"A\"\n}"
 						},
 						"url": {
-							"raw": "http://localhost:8000/cars/1",
-							"protocol": "http",
+							"raw": "{{URL}}/cars/1",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"cars",
 								"1"
@@ -529,12 +620,10 @@
 							}
 						],
 						"url": {
-							"raw": "http://localhost:8000/cars/2",
-							"protocol": "http",
+							"raw": "{{URL}}/cars/2",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"cars",
 								"2"
@@ -569,15 +658,13 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"car_id\": 3,\n  \"start_time\": \"2025-12-05\",\n  \"end_time\": \"2025-12-10\"\n}"
+							"raw": "{\n  \"car_id\": 5,\n  \"start_time\": \"2025-12-05\",\n  \"end_time\": \"2025-12-10\"\n}"
 						},
 						"url": {
-							"raw": "http://localhost:8000/cars/rent",
-							"protocol": "http",
+							"raw": "{{URL}}/cars/rent",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"cars",
 								"rent"
@@ -612,12 +699,10 @@
 							}
 						],
 						"url": {
-							"raw": "http://localhost:8000/reservations/user",
-							"protocol": "http",
+							"raw": "{{URL}}/reservations/user",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"reservations",
 								"user"
@@ -647,12 +732,10 @@
 							}
 						],
 						"url": {
-							"raw": "http://localhost:8000/reservations/",
-							"protocol": "http",
+							"raw": "{{URL}}/reservations/",
 							"host": [
-								"localhost"
+								"{{URL}}"
 							],
-							"port": "8000",
 							"path": [
 								"reservations",
 								""
@@ -673,7 +756,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"email\":\"\"\n}",
+							"raw": "{\n    \"email\":\"salmaadel2206@gmail.com\"\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -700,7 +783,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"email\": \"mazen.ahmed6002@gmail.com\",\n    \"otp\": \"204377\",\n    \"new_password\": \"123456789\"\n    \n}",
+							"raw": "{\n    \"email\": \"salmaadel2206@gmail.com\",\n    \"otp\": \"563636\",\n    \"new_password\": \"1234567890\"\n    \n}",
 							"options": {
 								"raw": {
 									"language": "json"

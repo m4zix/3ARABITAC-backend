@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 from app.schemas.otp import OTPRequest, OTPVerify
 from app.db.database import get_db
 from app.utils.emails import send_otp_email
-from app.core.email_service import send_email
+from app.services.email_service import send_email
 from app.models.user import User
 from app.models.password_otp import PasswordOTP
 from app.utils.hashing import hash

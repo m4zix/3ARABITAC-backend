@@ -1,6 +1,6 @@
 from typing import List
 from fastapi import Response, status, HTTPException, Depends, APIRouter, BackgroundTasks
-from app.core.email_service import send_email
+from app.services.email_service import send_email
 from app.models.user import User
 from app.models.role import Role
 from app.schemas.user import (
