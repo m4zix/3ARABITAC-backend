@@ -1,0 +1,505 @@
+2025-12-07 19:30:00,159 - app_logger - INFO - Incoming: GET http://127.0.0.1:8000/docs
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "cache-control": "max-age=0",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "cross-site",
+  "sec-fetch-mode": "navigate",
+  "sec-fetch-user": "?1",
+  "sec-fetch-dest": "document",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-07 19:30:00,161 - app_logger - INFO - Completed GET http://127.0.0.1:8000/docs Status: 200 Time: 1.88ms
+Response: <non-json response>
+2025-12-07 19:30:00,161 - app_logger - INFO - ================================================================================
+2025-12-07 19:30:01,231 - app_logger - INFO - Incoming: GET http://127.0.0.1:8000/openapi.json
+Headers: {
+  "host": "127.0.0.1:8000",
+  "connection": "keep-alive",
+  "sec-ch-ua-platform": "\"Linux\"",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json,*/*",
+  "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.8",
+  "sec-fetch-site": "same-origin",
+  "sec-fetch-mode": "cors",
+  "sec-fetch-dest": "empty",
+  "referer": "http://127.0.0.1:8000/docs",
+  "accept-encoding": "gzip, deflate, br, zstd"
+}
+Query: {}
+Body: {}
+2025-12-07 19:30:01,339 - app_logger - INFO - Completed GET http://127.0.0.1:8000/openapi.json Status: 200 Time: 107.60ms
+Response: {
+  "openapi": "3.1.0",
+  "info": {
+    "title": "3ARABITAC API",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/": {
+      "get": {
+        "tags": [
+          "Author"
+        ],
+        "summary": "M4Zix",
+        "operationId": "m4zix__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/login": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Login",
+        "operationId": "login_login_post",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_login_login_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "S...(truncated)
+2025-12-07 19:30:01,339 - app_logger - INFO - ================================================================================
+2025-12-07 19:33:17,180 - app_logger - INFO - Incoming: POST http://127.0.0.1:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "0d0c7ff3-0c8b-4c76-b4e6-ac17aa171693",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com'}
+2025-12-07 19:33:19,679 - app_logger - INFO - Completed POST http://127.0.0.1:8000/password/request-otp Status: 200 Time: 2499.32ms
+Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-07 19:33:19,679 - app_logger - INFO - ================================================================================
+2025-12-07 19:33:42,414 - app_logger - INFO - Incoming: POST http://127.0.0.1:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "faeefefe-b8c0-4e34-8a45-547198a9c50e",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "63"
+}
+Query: {}
+Body: {'email': 'salmaadel2206@gmail.com', 'otp': '652362'}
+2025-12-07 19:33:43,025 - app_logger - INFO - Completed POST http://127.0.0.1:8000/password/verify-otp Status: 400 Time: 611.01ms
+Response: {
+  "detail": "No OTP found for this email"
+}
+2025-12-07 19:33:43,025 - app_logger - INFO - ================================================================================
+2025-12-07 19:33:53,640 - app_logger - INFO - Incoming: POST http://127.0.0.1:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "9dde39c6-b294-4751-b460-17b319668d42",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '652362'}
+2025-12-07 19:33:54,287 - app_logger - INFO - Completed POST http://127.0.0.1:8000/password/verify-otp Status: 400 Time: 647.47ms
+Response: {
+  "detail": "Invalid OTP"
+}
+2025-12-07 19:33:54,288 - app_logger - INFO - ================================================================================
+2025-12-07 19:34:00,909 - app_logger - INFO - Incoming: POST http://127.0.0.1:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "8a4312c3-bb11-42b6-98b0-d8d1befe9750",
+  "host": "127.0.0.1:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '652362'}
+2025-12-07 19:34:01,560 - app_logger - INFO - Completed POST http://127.0.0.1:8000/password/verify-otp Status: 400 Time: 651.19ms
+Response: {
+  "detail": "Invalid OTP"
+}
+2025-12-07 19:34:01,560 - app_logger - INFO - ================================================================================
+2025-12-07 19:42:32,978 - app_logger - INFO - Incoming: GET http://0.0.0.0:8000/
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-07 19:42:32,980 - app_logger - INFO - Completed GET http://0.0.0.0:8000/ Status: 200 Time: 2.41ms
+Response: {
+  "Author": "Mazen Ahmed Haroon",
+  "Nickname": "M4ZiX",
+  "Links": {
+    "Website": "https://m4zix.github.io/",
+    "LinkedIn": "https://www.linkedin.com/in/mazenahmedharoon/",
+    "Email": "mazen.ahmed.haroon@gmail.com"
+  }
+}
+2025-12-07 19:42:32,980 - app_logger - INFO - ================================================================================
+2025-12-07 19:42:33,051 - app_logger - INFO - Incoming: GET http://0.0.0.0:8000/favicon.ico
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "referer": "http://0.0.0.0:8000/",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-07 19:42:33,052 - app_logger - INFO - Completed GET http://0.0.0.0:8000/favicon.ico Status: 404 Time: 0.98ms
+Response: {
+  "detail": "Not Found"
+}
+2025-12-07 19:42:33,052 - app_logger - INFO - ================================================================================
+2025-12-07 19:42:41,204 - app_logger - INFO - Incoming: GET http://0.0.0.0:8000/docs
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "upgrade-insecure-requests": "1",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-07 19:42:41,205 - app_logger - INFO - Completed GET http://0.0.0.0:8000/docs Status: 200 Time: 0.96ms
+Response: <non-json response>
+2025-12-07 19:42:41,205 - app_logger - INFO - ================================================================================
+2025-12-07 19:42:41,671 - app_logger - INFO - Incoming: GET http://0.0.0.0:8000/openapi.json
+Headers: {
+  "host": "0.0.0.0:8000",
+  "connection": "keep-alive",
+  "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "accept": "application/json,*/*",
+  "sec-gpc": "1",
+  "accept-language": "en-US,en;q=0.6",
+  "referer": "http://0.0.0.0:8000/docs",
+  "accept-encoding": "gzip, deflate"
+}
+Query: {}
+Body: {}
+2025-12-07 19:42:41,818 - app_logger - INFO - Completed GET http://0.0.0.0:8000/openapi.json Status: 200 Time: 147.22ms
+Response: {
+  "openapi": "3.1.0",
+  "info": {
+    "title": "3ARABITAC API",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/": {
+      "get": {
+        "tags": [
+          "Author"
+        ],
+        "summary": "M4Zix",
+        "operationId": "m4zix__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/login": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Login",
+        "operationId": "login_login_post",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_login_login_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "S...(truncated)
+2025-12-07 19:42:41,818 - app_logger - INFO - ================================================================================
+2025-12-07 19:42:57,501 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "afa4cdc5-1dd8-4ccb-8aa5-59cc683282a4",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '652362'}
+2025-12-07 19:42:58,145 - app_logger - INFO - Completed POST http://0.0.0.0:8000/password/verify-otp Status: 400 Time: 643.91ms
+Response: {
+  "detail": "OTP expired"
+}
+2025-12-07 19:42:58,145 - app_logger - INFO - ================================================================================
+2025-12-07 19:43:05,574 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "c5c03733-91f4-456f-bcb3-a37fcb943bb2",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com'}
+2025-12-07 19:43:08,078 - app_logger - INFO - Completed POST http://0.0.0.0:8000/password/request-otp Status: 200 Time: 2504.79ms
+Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-07 19:43:08,078 - app_logger - INFO - ================================================================================
+2025-12-07 19:43:33,438 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "da1d6b0c-70ca-4d69-bcc0-fa07bcbcc571",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '795662'}
+2025-12-07 19:43:34,497 - app_logger - ERROR - Request error: Can't call Query.update() or Query.delete() when order_by() has been called
+2025-12-07 19:43:37,307 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "52a2767e-d4ac-46e4-b612-1ea6a6ab1268",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '795662'}
+2025-12-07 19:43:38,389 - app_logger - ERROR - Request error: Can't call Query.update() or Query.delete() when order_by() has been called
+2025-12-07 19:44:34,122 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "97694073-e69a-4351-8981-a9a039b9500c",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '795662'}
+2025-12-07 19:44:35,120 - app_logger - ERROR - Request error: Can't call Query.update() or Query.delete() when order_by() has been called
+2025-12-07 19:45:07,096 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "58120e12-3386-4db7-b8c7-c9b1c6e78723",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '795662'}
+2025-12-07 19:45:08,402 - app_logger - ERROR - Request error: 1 validation errors:
+  {'type': 'model_attributes_type', 'loc': ('response', 'token'), 'msg': 'Input should be a valid dictionary or object to extract fields from', 'input': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTMsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc2NTczNDMwN30.qaU2K8ZWEhU3iKNz5JMX1e5QZ4ZL7F8mgqXaylVxgz8'}
+
+2025-12-07 19:46:56,868 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "22adde3d-c845-40f9-8c89-fa241618292f",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '795662'}
+2025-12-07 19:46:57,542 - app_logger - INFO - Completed POST http://0.0.0.0:8000/password/verify-otp Status: 400 Time: 674.93ms
+Response: {
+  "detail": "No OTP found for this email"
+}
+2025-12-07 19:46:57,542 - app_logger - INFO - ================================================================================
+2025-12-07 19:48:12,927 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "3f428da1-2e8d-4711-b484-9bbd58e52be0",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '795662'}
+2025-12-07 19:48:13,544 - app_logger - INFO - Completed POST http://0.0.0.0:8000/password/verify-otp Status: 400 Time: 617.47ms
+Response: {
+  "detail": "No OTP found for this email"
+}
+2025-12-07 19:48:13,545 - app_logger - INFO - ================================================================================
+2025-12-07 19:48:25,627 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/request-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "d3dc1dde-b8ed-4e72-bf95-5f9545cc3648",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "43"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com'}
+2025-12-07 19:48:28,189 - app_logger - INFO - Completed POST http://0.0.0.0:8000/password/request-otp Status: 200 Time: 2562.25ms
+Response: {
+  "message": "OTP sent successfully to your email"
+}
+2025-12-07 19:48:28,189 - app_logger - INFO - ================================================================================
+2025-12-07 19:48:44,330 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/verify-otp
+Headers: {
+  "content-type": "application/json",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "b3842a71-51bd-4411-a6c6-e2af4db84681",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "65"
+}
+Query: {}
+Body: {'email': 'mazen.ahmed6002@gmail.com', 'otp': '934037'}
+2025-12-07 19:48:45,597 - app_logger - INFO - Completed POST http://0.0.0.0:8000/password/verify-otp Status: 200 Time: 1267.23ms
+Response: {
+  "message": "Password reset successfully",
+  "token": "***"
+}
+2025-12-07 19:48:45,597 - app_logger - INFO - ================================================================================
+2025-12-07 19:49:43,137 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/password/reset-password
+Headers: {
+  "content-type": "application/json",
+  "authorization": "***",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "b9f53e03-5638-4f67-bd4a-5b28cb4608a4",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "39"
+}
+Query: {}
+Body: {'new_password': '***'}
+2025-12-07 19:49:44,478 - app_logger - INFO - Completed POST http://0.0.0.0:8000/password/reset-password Status: 200 Time: 1341.42ms
+Response: {
+  "message": "Password reset successfully"
+}
+2025-12-07 19:49:44,478 - app_logger - INFO - ================================================================================
+2025-12-07 19:49:56,317 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/login
+Headers: {
+  "content-type": "application/x-www-form-urlencoded",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "f36765df-9433-4a96-b38c-08cf31e2fad9",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "55"
+}
+Query: {}
+Body: username=mazen.ahmed6002%40gmail.com&password=123456789
+2025-12-07 19:49:57,380 - app_logger - INFO - Completed POST http://0.0.0.0:8000/login Status: 403 Time: 1063.67ms
+Response: {
+  "detail": "Invalid Credentials"
+}
+2025-12-07 19:49:57,380 - app_logger - INFO - ================================================================================
+2025-12-07 19:50:02,573 - app_logger - INFO - Incoming: POST http://0.0.0.0:8000/login
+Headers: {
+  "content-type": "application/x-www-form-urlencoded",
+  "user-agent": "PostmanRuntime/7.49.1",
+  "accept": "*/*",
+  "postman-token": "3b6706bd-decb-4885-bf95-6bc5c967f381",
+  "host": "0.0.0.0:8000",
+  "accept-encoding": "gzip, deflate, br",
+  "connection": "keep-alive",
+  "content-length": "54"
+}
+Query: {}
+Body: username=mazen.ahmed6002%40gmail.com&password=22102006
+2025-12-07 19:50:03,627 - app_logger - INFO - Completed POST http://0.0.0.0:8000/login Status: 200 Time: 1054.36ms
+Response: {
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTMsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc2NTczNDYwM30.EJ9dacRzBdy6QoczjYC3iZYS_kj6dlGxB_DhFJlXz4I",
+  "token_type": "bearer"
+}
+2025-12-07 19:50:03,627 - app_logger - INFO - ================================================================================

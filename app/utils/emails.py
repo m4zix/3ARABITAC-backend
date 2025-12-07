@@ -110,7 +110,6 @@ def send_otp_email(to_email: str, user_name: str, send_email, otp):
 </html>
 """
 
-    # send_email(to_email=email, subject="Your OTP Code", message=message,)
     send_email(
         to_email,
         user_name,

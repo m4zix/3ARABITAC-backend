@@ -31,6 +31,5 @@ def send_email(to_email: str, subject: str, message: str):
 
     try:
         service.users().messages().send(userId="me", body={"raw": raw}).execute()
-        print(f"Email sent to {to_email}")
     except Exception as e:
         print("Failed to send email:", e)

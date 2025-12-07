@@ -1,8 +1,9 @@
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 from datetime import datetime, timedelta, timezone
 
-from app.schemas.otp import OTPRequest, OTPVerify
+from app.core.security import oauth2, roles
+from app.schemas.otp import OTPRequest, OTPVerify, VerifiedOTP, ResetPassword
 from app.db.database import get_db
 from app.utils.emails import send_otp_email
 from app.services.email_service import send_email
@@ -38,12 +39,13 @@ def request_otp(payload: OTPRequest, db: Session = Depends(get_db)):
 
 
 # ---------------------------------------------------------
-# 2. VERIFY OTP AND RESET PASSWORD
+# 2. VERIFY OTP
 # ---------------------------------------------------------
-@router.post("/reset-password")
-def reset_password(payload: OTPVerify, db: Session = Depends(get_db)):
+@router.post("/verify-otp", response_model=VerifiedOTP)
+def verify_otp(payload: OTPVerify, db: Session = Depends(get_db)):
     otp_entry_query = db.query(PasswordOTP).filter(PasswordOTP.email == payload.email)
-    otp_entry = otp_entry_query.first()
+    otp_entry_query_orderd = otp_entry_query.order_by(PasswordOTP.id.desc())
+    otp_entry = otp_entry_query_orderd.first()
     if not otp_entry:
         raise HTTPException(status_code=400, detail="No OTP found for this email")
 
@@ -54,9 +56,35 @@ def reset_password(payload: OTPVerify, db: Session = Depends(get_db)):
         raise HTTPException(status_code=400, detail="OTP expired")
 
     user = db.query(User).filter(User.email == payload.email).first()
-    user.password = hash(payload.new_password)
-    db.commit()
+    access_token = oauth2.create_access_token(
+        data={"id": user.id, "role": user.role.role}
+    )
     otp_entry_query.delete()
     db.commit()
 
-    return {"message": "Password reset successfully"}
+    return {
+        "message": "Password reset successfully",
+        "token": {"access_token": access_token, "token_type": "Bearer"},
+    }
+
+
+# ---------------------------------------------------------
+# 2. Reset Password
+# ---------------------------------------------------------
+@router.post("/reset-password")
+def reset_password(
+    payload: ResetPassword,
+    db: Session = Depends(get_db),
+    current_user=Depends(roles.get_current_user),
+):
+    if not payload.new_password:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="No provided field to update password.",
+        )
+
+    current_user.password = hash(payload.new_password)
+    db.commit()
+    return {
+        "message": "Password reset successfully",
+    }
