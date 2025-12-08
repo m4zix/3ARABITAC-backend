@@ -45,6 +45,6 @@ class CarUpdate(BaseModel):
     transmission: Optional[str] = None
     body: Optional[str] = None
     description: Optional[str] = None
-    img: Optional[str] = None
     images: Optional[List[CarImageCreate]] = None
     brand_logo: Optional[str] = None
+    is_available: Optional[bool] = None
