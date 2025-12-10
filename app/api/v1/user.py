@@ -62,7 +62,7 @@ def admin_create_user(
 
     new_user = User(**user.dict(exclude={"role"}))
     new_user.role_id = role.id
-    user.password = hashing.hash(user.password)
+    new_user.password = hashing.hash(user.password)
     db.add(new_user)
     db.commit()
     db.refresh(new_user)
