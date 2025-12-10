@@ -12,9 +12,9 @@ def send_welcome_email(to_email: str, user_name: str, send_email):
 
       <!-- Logo Section -->
       <div style="text-align:center; margin-bottom:20px;">
-        <img src="https://i.ibb.co/mrBmYZHD/32257f42c0936abc4d525e9ff80786cdb4f27ca0.png" alt="3ARABITAC Logo" style="width:120px; margin-bottom:10px;" />
+        <img src="https://i.ibb.co/mrBmYZHD/32257f42c0936abc4d525e9ff80786cdb4f27ca0.png" alt="3ARABITAK Logo" style="width:120px; margin-bottom:10px;" />
         <h1 style="color:#d62828; margin:0; font-size:32px; letter-spacing:1px;">
-          3ARABITAC
+          3ARABITAK
         </h1>
         <p style="color:#555; margin-top:5px; font-size:14px;">
           Your Trusted Car Rental Service
@@ -22,7 +22,7 @@ def send_welcome_email(to_email: str, user_name: str, send_email):
       </div>
 
       <h2 style="color:#333;">Welcome to 
-        <span style="color:#d62828;">3ARABITAC</span>!
+        <span style="color:#d62828;">3ARABITAK</span>!
       </h2>
 
       <p style="color:#444; line-height:1.6;">
@@ -31,7 +31,7 @@ def send_welcome_email(to_email: str, user_name: str, send_email):
 
       <p style="color:#444; line-height:1.6;">
         We're excited to have you join 
-        <strong style="color:#d62828;">3ARABITAC</strong>!
+        <strong style="color:#d62828;">3ARABITAK</strong>!
         Your account has been successfully created.<br><br>
         You can now browse cars, create reservations, and manage your rentals easily.
       </p>
@@ -43,7 +43,7 @@ def send_welcome_email(to_email: str, user_name: str, send_email):
       <hr style="border:none; border-top:1px solid #ddd; margin:30px 0;">
 
       <p style="color:#999; font-size:12px; text-align:center;">
-        © {year} <span style="color:#d62828;">3ARABITAC</span>. All rights reserved.
+        © {year} <span style="color:#d62828;">3ARABITAK</span>. All rights reserved.
       </p>
 
     </div>
@@ -53,7 +53,7 @@ def send_welcome_email(to_email: str, user_name: str, send_email):
 
     send_email(
         to_email=to_email,
-        subject="Welcome to 3ARABITAC!",
+        subject="Welcome to 3ARABITAK!",
         message=html_message,
     )
 
@@ -69,9 +69,9 @@ def send_otp_email(to_email: str, user_name: str, send_email, otp):
 
       <!-- Logo Section -->
       <div style="text-align:center; margin-bottom:20px;">
-        <img src="https://i.ibb.co/mrBmYZHD/32257f42c0936abc4d525e9ff80786cdb4f27ca0.png" alt="3ARABITAC Logo" style="width:120px; margin-bottom:10px;" />
+        <img src="https://i.ibb.co/mrBmYZHD/32257f42c0936abc4d525e9ff80786cdb4f27ca0.png" alt="3ARABITAK Logo" style="width:120px; margin-bottom:10px;" />
         <h1 style="color:#d62828; margin:0; font-size:32px; letter-spacing:1px;">
-          3ARABITAC
+          3ARABITAK
         </h1>
         <p style="color:#555; margin-top:5px; font-size:14px;">
           Your Trusted Car Rental Service
@@ -83,7 +83,7 @@ def send_otp_email(to_email: str, user_name: str, send_email, otp):
       <p style="color:#444; line-height:1.6;">
         Hello,<br><br>
         We received a request to reset your password for your 
-        <strong style="color:#d62828;">3ARABITAC</strong> account.
+        <strong style="color:#d62828;">3ARABITAK</strong> account.
       </p>
 
       <p style="color:#444; font-size:16px;">
@@ -102,7 +102,7 @@ def send_otp_email(to_email: str, user_name: str, send_email, otp):
       <hr style="border:none; border-top:1px solid #ddd; margin:30px 0;">
 
       <p style="color:#999; font-size:12px; text-align:center;">
-        © {year} <span style="color:#d62828;">3ARABITAC</span> — Secure Password Reset System
+        © {year} <span style="color:#d62828;">3ARABITAK</span> — Secure Password Reset System
       </p>
 
     </div>

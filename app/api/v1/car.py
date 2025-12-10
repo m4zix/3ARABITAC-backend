@@ -138,7 +138,6 @@ def delete_car(
 @router.get("/", response_model=List[CarOut])
 def get_cars(
     db: Session = Depends(get_db),
-    current_user=Depends(roles.get_current_user),
     limit: Optional[int] = None,
     skip: int = 0,
     is_available: Optional[bool] = None,
