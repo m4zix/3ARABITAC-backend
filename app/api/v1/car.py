@@ -101,13 +101,14 @@ def update_car(
             detail="This car doesn't exist",
         )
 
-    data = updated_car.dict(exclude_unset=True)
-    if data.images:
-        for img in data.images:
-            car_image = CarImage(car_id=data.id, img_url=img.img_url)
+    data = updated_car.dict(exclude={"images"}, exclude_unset=True)
+    imagesData = updated_car.dict(exclude_unset=True)
+    if imagesData["images"]:
+        for img in imagesData["images"]:
+            car_image = CarImage(car_id=car.id, img_url=img["img_url"])
             db.add(car_image)
 
-    if not data:
+    if not imagesData:
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
             detail="No fields provided to update",
