@@ -102,6 +102,10 @@ def update_car(
         )
 
     data = updated_car.dict(exclude_unset=True)
+    if data.images:
+        for img in data.images:
+            car_image = CarImage(car_id=data.id, img_url=img.img_url)
+            db.add(car_image)
 
     if not data:
         raise HTTPException(
