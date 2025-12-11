@@ -103,7 +103,7 @@ def update_car(
 
     data = updated_car.dict(exclude={"images"}, exclude_unset=True)
     imagesData = updated_car.dict(exclude_unset=True)
-    if imagesData["images"]:
+    if imagesData.get("images"):
         for img in imagesData["images"]:
             car_image = CarImage(car_id=car.id, img_url=img["img_url"])
             db.add(car_image)
